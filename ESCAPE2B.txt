@@ -1,0 +1,22 @@
+RC=0
+core
+/usr/bin/bash: line 1: /tmp/p2/sys/kernel/core_pattern: Permission denied
+WR=1
+core
+/usr/bin/bash: line 1: /proc/sys/kernel/core_pattern: Permission denied
+SBX=1
+core
+UEVENT
+
+/usr/bin/bash: line 1: /sys/kernel/uevent_helper: Permission denied
+WR2=1
+
+SRC=0
+
+--w------- 1 nobody nogroup 0 Jan  1 12:23 /proc/sysrq-trigger
+/usr/bin/bash: line 1: /proc/sysrq-trigger: Permission denied
+SR=1
+register
+status
+2
+DONE
