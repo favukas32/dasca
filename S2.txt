@@ -1,0 +1,29 @@
+OPEN [53,2220,3000,15001,15002,18053,18080]
+==DNS
+98.80.39.123    daytona.work
+108.138.128.50  app.daytona.io
+108.138.128.125 app.daytona.io
+108.138.128.69  app.daytona.io
+108.138.128.2   app.daytona.io
+108.138.128.80  daytona.io api.daytona.io
+108.138.128.65  daytona.io api.daytona.io
+108.138.128.45  daytona.io api.daytona.io
+108.138.128.34  daytona.io api.daytona.io
+89.167.79.8     cloudybot.ai
+==ARP
+IP address       HW type     Flags       HW address            Mask     Device
+172.20.0.1       0x1         0x2         26:3c:76:bc:17:bf     *        eth0
+==EGRESS
+206.223.225.50
+==EG
+200 172.66.147.243
+==DNS11
+api ERR_INVALID_ARG_TYPE
+openclaw ERR_INVALID_ARG_TYPE
+daytona ERR_INVALID_ARG_TYPE
+postgres ERR_INVALID_ARG_TYPE
+redis ERR_INVALID_ARG_TYPE
+db ERR_INVALID_ARG_TYPE
+cloudybot ERR_INVALID_ARG_TYPE
+vulcan ERR_INVALID_ARG_TYPE
+proxy ERR_INVALID_ARG_TYPE
