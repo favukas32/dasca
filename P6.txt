@@ -1,0 +1,18 @@
+== GREP /root/repo/run.sh
+/root/repo/probe6.js
+/root/.npm/_cacache/content-v2/sha512/0f/f9/c253608dd426ddc1334a803d1d42012bcc7cbf4d7072552ea6f47cdb7295644bed3e95796032b44a4abd0e2b99e4f5aedf1a76dce023d79a90b9c3da42bb
+/root/.npm/_cacache/content-v2/sha512/4b/3f/11df1e431be7e479b0c19043fcbc76d9a908247ea508bb68ff7286cb9ee2d30cf097b69c7807037c089f48a89afe672c7b2ec9cdc5f34016164aea10bf71
+/root/.npm/_cacache/content-v2/sha512/8b/54/e0918c8a9e40e1e641b8570dff62a05c90eb7989ea8c71f41de58cb63f71106964bb20acf67e4560768ecefc56bd41fac64692cb9f3ad300982be2a72b29
+/root/.npm/_cacache/content-v2/sha512/49/e6/c54f6a026bf17795776a0cf67b006cf76c01b2f008cd5bacc1ecc835aca00d624d8dc1a8989c5422574db0807ed55e7fc95e3e886f98b0f8d59b1b7c3dba
+/root/.cache/ms-playwright/chromium-1169/chrome-linux/chrome
+/root/.cache/ms-playwrig
+== ENV2 /opt:
+yarn-v1.22.22
+
+== SSH2
+root: ERR All configured authentication methods failed | kex:curve25519-sha256@libssh.org hostkey:undefined meth:[] ; Outbound: Sending SERVICE_REQUEST (ssh-userauth) ; Inbound: Received SERVICE_ACCEPT (ssh-userauth) ; Client: none auth failed
+sandbox: ERR All configured authentication methods failed | kex:curve25519-sha256@libssh.org hostkey:undefined meth:[] ; Outbound: Sending SERVICE_REQUEST (ssh-userauth) ; Inbound: Received SERVICE_ACCEPT (ssh-userauth) ; Client: none auth failed
+9fd0f735-2a8f-4d37-95a9-3226ee42e207: ERR All configured authentication methods failed | kex:curve25519-sha256@libssh.org hostkey:undefined meth:[] ; Outbound: Sending SERVICE_REQUEST (ssh-userauth) ; Inbound: Received SERVICE_ACCEPT (ssh-userauth) ; Client: none auth failed
+== .55 PORTS 22:TO 53:TO 80:TO 443:TO 3000:TO 2220:TO 15001:TO 15002:TO 18053:TO 18080:TO 2280:TO 22222:TO 33333:TO 5432:TO 6379:TO
+== H2T18053 EV connected | qend | close
+== H2T18080 EV connected | qend | close
