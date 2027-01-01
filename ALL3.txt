@@ -1,0 +1,88 @@
+=== HTTPS3000
+HTTP/2 200 
+content-type: application/json; charset=utf-8
+content-length: 89
+date: Fri, 01 Jan 2027 12:08:44 GMT
+
+{"buildSha":"0400b1506cdb0fc1363ab4983776395f2d5fb1f5","status":"ok","version":"0.254.0"}
+-- /health
+HTTP/2 404 
+content-type: text/plain
+content-length: 18
+date: Fri, 01 Jan 2027 12:08:44 GMT
+
+404 page not found
+-- /api
+HTTP/2 404 
+content-type: text/plain
+content-length: 18
+date: Fri, 01 Jan 2027 12:08:44 GMT
+
+404 page not found
+-- /v1
+HTTP/2 404 
+content-type: text/plain
+content-length: 18
+date: Fri, 01 Jan 2027 12:08:44 GMT
+
+404 page not found
+-- /version
+HTTP/2 404 
+content-type: text/plain
+content-length: 18
+date: Fri, 01 Jan 2027 12:08:44 GMT
+
+404 page not found
+-- /status
+HTTP/2 404 
+content-type: text/plain
+content-length: 18
+date: Fri, 01 Jan 2027 12:08:44 GMT
+
+404 page not found
+-- /docs
+HTTP/2 404 
+content-type: text/plain
+content-length: 18
+date: Fri, 01 Jan 2027 12:08:44 GMT
+
+404 page not found
+-- /openapi.json
+HTTP/2 404 
+content-type: text/plain
+content-length: 18
+date: Fri, 01 Jan 2027 12:08:44 GMT
+
+404 page not found
+=== CMD
+'sleep' 'infinity'=== HOME
+ls: cannot access '/root/.ssh': No such file or directory
+ls: cannot access '/etc/ssh': No such file or directory
+/home/daytona:
+total 0
+drwxr-xr-x 2 root root 10 Jan  1 11:30 .
+drwxr-xr-x 1 root root 29 Jan  1 11:30 ..
+
+/home/node:
+total 12
+drwxr-xr-x 2 node node   57 Apr 22  2026 .
+drwxr-xr-x 1 root root   29 Jan  1 11:30 ..
+-rw-r--r-- 1 node node  220 Sep  6  2025 .bash_logout
+-rw-r--r-- 1 node node 3526 Sep  6  2025 .bashrc
+-rw-r--r-- 1 node node  807 Sep  6  2025 .profile
+127.0.0.1	localhost
+::1	localhost ip6-localhost ip6-loopback
+fe00::	ip6-localnet
+ff00::	ip6-mcastprefix
+ff02::1	ip6-allnodes
+ff02::2	ip6-allrouters
+172.20.0.88	3497164f-4a51-468b-83c9-06c04057ffe1
+
+=== FIND
+=== DNS
+app.daytona.io 108.138.128.2
+otel-collector.app.daytona.io 100.60.191.119
+api.daytona.io 108.138.128.45
+=== PORTSCAN
+OPEN 172.20.0.1 [53,2220,3000,15001,15002,18053,18080] next=66336
+OPEN 127.0.0.1 [2280,22220,22222,33333] next=66336
