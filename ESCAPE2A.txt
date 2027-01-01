@@ -1,0 +1,42 @@
+=PERMS
+ls: cannot access '/dev/sda': No such file or directory
+ls: cannot access '/dev/sda1': No such file or directory
+ls: cannot access '/dev/md1': No such file or directory
+crw-rw-rw- 1 nobody nogroup 10, 229 Dec 28 08:08 /dev/fuse
+crw------- 1 nobody nogroup 10, 183 Dec 28 08:08 /dev/hwrng
+crw-rw---- 1 nobody nogroup 10, 232 Dec 31 21:37 /dev/kvm
+crw-r----- 1 nobody nogroup  1,   1 Dec 28 08:08 /dev/mem
+crw-rw-rw- 1 nobody nogroup 10, 200 Dec 28 08:08 /dev/net/tun
+crw-r----- 1 nobody nogroup  1,   4 Dec 28 08:08 /dev/port
+crw------- 1 nobody nogroup 10, 231 Dec 28 08:08 /dev/snapshot
+crw-rw---- 1 nobody nogroup 10, 224 Dec 28 08:08 /dev/tpm0
+crw------- 1 nobody nogroup 10, 223 Dec 28 08:08 /dev/uinput
+crw------- 1 nobody nogroup 10, 257 Dec 28 08:08 /dev/userfaultfd
+=BLK
+ 68 65 61 64 3a 20 63 61 6e 6e 6f 74 20 6f 70 65
+ 6e 20 27 2f 64 65 76 2f 73 64 61 27 20 66 6f 72
+rc=0
+ 68 65 61 64 3a 20 63 61 6e 6e 6f 74 20 6f 70 65
+ 6e 20 27 2f 64 65 76 2f 6d 64 31 27 20 66 6f 72
+rc=0
+ 68 65 61 64 3a 20 63 61 6e 6e 6f 74 20 6f 70 65
+ 6e 20 27 2f 64 65 76 2f 6d 65 6d 27 20 66 6f 72
+rc=0
+PORTFAIL Permission denied
+=OPEN
+/dev/kvm FAIL Permission denied
+/dev/snapshot FAIL Permission denied
+/dev/tpm0 FAIL Permission denied
+/dev/fuse OK
+/dev/net/tun OK
+/dev/uinput FAIL Permission denied
+/dev/userfaultfd FAIL Permission denied
+/dev/hwrng FAIL Permission denied
+=MOUNT
+mount: /tmp/m2: permission denied.
+       dmesg(1) may have more information after failed mount system call.
+rc=32
+mount: /tmp/m3: permission denied.
+       dmesg(1) may have more information after failed mount system call.
+rc=32
+=DONE
