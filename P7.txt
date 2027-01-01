@@ -1,0 +1,35 @@
+== GETROUTES
+/workspaces=404  404 page not found
+/workspaces/x=404  404 page not found
+/workspaces/x/toolbox/=404  404 page not found
+/images/exists=404  404 page not found
+/images=404  404 page not found
+/snapshots=404  404 page not found
+/volumes=404  404 page not found
+/swagger/index.html=404  404 page not found
+/swagger/doc.json=404  404 page not found
+/docs=404  404 page not found
+/health=404  404 page not found
+/healthz=404  404 page not found
+/openapi.json=404  404 page not found
+/fleet=404  404 page not found
+/nodes=404  404 page not found
+/workers=404  404 page not found
+/containers=404  404 page not found
+/jobs=404  404 page not found
+/events=404  404 page not found
+/queue=404  404 page not found
+== POST /workspaces 404  404 page not found
+== POST /images/pull 404  404 page not found
+== PLAIN3000 / 400 Client sent an HTTP request to an HTTPS server.
+
+== SNI15001 foo.app.daytona.io ERR ECONNRESET
+== SNI15001 app.daytona.io. ERR ECONNRESET
+== SNI15001 APP.daytona.io OK *.app.daytona.io
+== SSHPW
+root/supersecretapikey: ERR All configured authentication methods failed
+root/secret_api_token: ERR All configured authentication methods failed
+sandbox/supersecretapikey: ERR All configured authentication methods failed
+sandbox/secret_api_token: ERR All configured authentication methods failed
+50e5f4ad-03e9-4d2e-83e5-293b54366d0e/supersecretapikey: ERR All configured authentication methods failed
+50e5f4ad-03e9-4d2e-83e5-293b54366d0e/secret_api_token: ERR All configured authentication methods failed
