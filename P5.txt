@@ -1,0 +1,65 @@
+### unix
+Num       RefCount Protocol Flags    Type St Inode Path
+### daemons
+== 2280/ [404] HTTP/1.1 404 Not Found  Content-Type: text/plain  X-Request-Id: 88a8ad19-5318-4fa2-9f5d-42de669ed466  Date: Fri, 01 Jan 2027 11:57:47 GMT  Content-Len :: 404 page not found
+== 2280/health [404] HTTP/1.1 404 Not Found  Content-Type: text/plain  X-Request-Id: 650a799b-e2f0-4f8f-b7e3-3af763cf2cd1  Date: Fri, 01 Jan 2027 11:57:47 GMT  Content-Len :: 404 page not found
+== 2280/version [200] HTTP/1.1 200 OK  Content-Type: application/json; charset=utf-8  X-Request-Id: 15d7549c-6ace-436f-82cd-632c71555157  Date: Fri, 01 Jan 2027 11:57:47 GM :: {"buildSha":"0400b1506cdb0fc1363ab4983776395f2d5fb1f5","version":"0.254.0"}
+== 2280/api [404] HTTP/1.1 404 Not Found  Content-Type: text/plain  X-Request-Id: 5b05431a-f8a5-4d9b-95c6-cc10af2f2df9  Date: Fri, 01 Jan 2027 11:57:47 GMT  Content-Len :: 404 page not found
+== 2280/docs [404] HTTP/1.1 404 Not Found  Content-Type: text/plain  X-Request-Id: f08cba8e-f5cc-455c-9265-be7b4612b562  Date: Fri, 01 Jan 2027 11:57:47 GMT  Content-Len :: 404 page not found
+== 2280/openapi.json [404] HTTP/1.1 404 Not Found  Content-Type: text/plain  X-Request-Id: cb3d4cd7-f2a4-41a6-956a-44a2cdb0d555  Date: Fri, 01 Jan 2027 11:57:47 GMT  Content-Len :: 404 page not found
+== 2280/metrics [404] HTTP/1.1 404 Not Found  Content-Type: text/plain  X-Request-Id: aa110892-9258-4760-9522-4b1f1074f9c1  Date: Fri, 01 Jan 2027 11:57:47 GMT  Content-Len :: 404 page not found
+== 22220/ [000]  :: 404 page not found
+== 22220/health [000]  :: 404 page not found
+== 22220/version [000]  :: 404 page not found
+== 22220/api [000]  :: 404 page not found
+== 22220/docs [000]  :: 404 page not found
+== 22220/openapi.json [000]  :: 404 page not found
+== 22220/metrics [000]  :: 404 page not found
+== 22222/ [200] HTTP/1.1 200 OK  Accept-Ranges: bytes  Content-Length: 2104  Content-Type: text/html; charset=utf-8  Date: Fri, 01 Jan 2027 11:57:47 GMT     :: <!doctype html> <html>   <head>     <title>Web Terminal</title>     <link rel="stylesheet" href="/xterm.css" />     <script src="/xterm.js"></script>     <script src="/xterm-addon-fit.js"></script>     <style>       html,       body {         margin:
+== 22222/health [404] HTTP/1.1 404 Not Found  Content-Type: text/plain; charset=utf-8  X-Content-Type-Options: nosniff  Date: Fri, 01 Jan 2027 11:57:47 GMT  Content-Length: :: 404 page not found 
+== 22222/version [404] HTTP/1.1 404 Not Found  Content-Type: text/plain; charset=utf-8  X-Content-Type-Options: nosniff  Date: Fri, 01 Jan 2027 11:57:47 GMT  Content-Length: :: 404 page not found 
+== 22222/api [404] HTTP/1.1 404 Not Found  Content-Type: text/plain; charset=utf-8  X-Content-Type-Options: nosniff  Date: Fri, 01 Jan 2027 11:57:47 GMT  Content-Length: :: 404 page not found 
+== 22222/docs [404] HTTP/1.1 404 Not Found  Content-Type: text/plain; charset=utf-8  X-Content-Type-Options: nosniff  Date: Fri, 01 Jan 2027 11:57:47 GMT  Content-Length: :: 404 page not found 
+== 22222/openapi.json [404] HTTP/1.1 404 Not Found  Content-Type: text/plain; charset=utf-8  X-Content-Type-Options: nosniff  Date: Fri, 01 Jan 2027 11:57:47 GMT  Content-Length: :: 404 page not found 
+== 22222/metrics [404] HTTP/1.1 404 Not Found  Content-Type: text/plain; charset=utf-8  X-Content-Type-Options: nosniff  Date: Fri, 01 Jan 2027 11:57:47 GMT  Content-Length: :: 404 page not found 
+== 33333/ [200] HTTP/1.1 200 OK  Accept-Ranges: bytes  Content-Length: 11506  Content-Type: text/html; charset=utf-8  Date: Fri, 01 Jan 2027 11:57:47 GMT     :: <!doctype html> <html lang="en">   <head>     <meta charset="UTF-8" />     <meta name="viewport" content="width=device-width, initial-scale=1.0" />     <title>Screen Recordings</title>     <style>       * {         box-sizing: border-box;         mar
+== 33333/health [404] HTTP/1.1 404 Not Found  Content-Type: text/plain  Date: Fri, 01 Jan 2027 11:57:47 GMT  Content-Length: 18     :: 404 page not found
+== 33333/version [404] HTTP/1.1 404 Not Found  Content-Type: text/plain  Date: Fri, 01 Jan 2027 11:57:47 GMT  Content-Length: 18     :: 404 page not found
+== 33333/api [404] HTTP/1.1 404 Not Found  Content-Type: text/plain  Date: Fri, 01 Jan 2027 11:57:47 GMT  Content-Length: 18     :: 404 page not found
+== 33333/docs [404] HTTP/1.1 404 Not Found  Content-Type: text/plain  Date: Fri, 01 Jan 2027 11:57:47 GMT  Content-Length: 18     :: 404 page not found
+== 33333/openapi.json [404] HTTP/1.1 404 Not Found  Content-Type: text/plain  Date: Fri, 01 Jan 2027 11:57:47 GMT  Content-Length: 18     :: 404 page not found
+== 33333/metrics [404] HTTP/1.1 404 Not Found  Content-Type: text/plain  Date: Fri, 01 Jan 2027 11:57:47 GMT  Content-Length: 18     :: 404 page not found
+### passwd
+lp:x:7:7:lp:/var/spool/lpd:/usr/sbin/nologin
+mail:x:8:8:mail:/var/mail:/usr/sbin/nologin
+news:x:9:9:news:/var/spool/news:/usr/sbin/nologin
+uucp:x:10:10:uucp:/var/spool/uucp:/usr/sbin/nologin
+proxy:x:13:13:proxy:/bin:/usr/sbin/nologin
+www-data:x:33:33:www-data:/var/www:/usr/sbin/nologin
+backup:x:34:34:backup:/var/backups:/usr/sbin/nologin
+list:x:38:38:Mailing List Manager:/var/list:/usr/sbin/nologin
+irc:x:39:39:ircd:/run/ircd:/usr/sbin/nologin
+_apt:x:42:65534::/nonexistent:/usr/sbin/nologin
+nobody:x:65534:65534:nobody:/nonexistent:/usr/sbin/nologin
+node:x:1000:1000::/home/node:/bin/bash
+### daytonafiles
+/home/daytona
+/root/.daytona
+/tmp/daytona-daemon.log
+/tmp/daytona_repl_worker.py
+/usr/local/bin/daytona
+/usr/local/lib/daytona-computer-use
+### env1
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+HOSTNAME=bed83ce1-0f09-4f7a-9b58-04712c96beb6
+DAYTONA_SANDBOX_ID=bed83ce1-0f09-4f7a-9b58-04712c96beb6
+DAYTONA_SANDBOX_SNAPSHOT=cr.app.daytona.io/sbox/daytona-46c0da740c77e319e75ee69cef53cf8dde455097f177cc218115e46aff10271e:daytona
+DAYTONA_SANDBOX_USER=daytona
+DAYTONA_AMD_KFD_TOPOLOGY_WAIT=
+DAYTONA_OTEL_ENDPOINT=https://otel-collector.app.daytona.io
+DAYTONA_ORGANIZATION_ID=a1bfba77-6efc-4801-85b2-ff3b284792ca
+DAYTONA_REGION_ID=us
+NODE_VERSION=20.20.2
+YARN_VERSION=1.22.22
+PLAYWRIGHT_BROWSERS_PATH=/ms-playwright
+HOME=/root
