@@ -1,0 +1,36 @@
+UIDMAP
+         0     951968      65536
+GIDMAP
+         0     951968      65536
+NSUSER
+user:[4026534446]
+user:[4026534446]
+PIDNS
+pid:[4026534450]
+pid:[4026534450]
+SHARED
+0
+CAPS
+CapInh:	000001ffffffffff
+CapPrm:	000001ffffffffff
+CapEff:	000001ffffffffff
+CapBnd:	000001ffffffffff
+CapAmb:	000001ffffffffff
+NoNewPrivs:	0
+Seccomp:	2
+Seccomp_filters:	1
+FS
+	fuseblk
+nodev	fuse
+nodev	fusectl
+nodev	overlay
+UNSHARE
+uid=0(root) gid=0(root) groups=0(root)
+         0          0          1
+OVL
+mount: /tmp/ovl/m: wrong fs type, bad option, bad superblock on overlay, missing codepage or helper program, or other error.
+       dmesg(1) may have more information after failed mount system call.
+OVLRC=32
+IO
+0
+DONE
