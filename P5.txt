@@ -1,0 +1,8 @@
+== RAW18053 h2preface+settings closed 0B ""
+== RAW18080 h2preface+settings closed 0B ""
+== RAW18053 0x00 closed 0B ""
+== RAW18080 0x00 timeout 0B ""
+== RAW18053 G closed 0B ""
+== RAW18080 G timeout 0B ""
+== RAW18053 H10 closed 0B ""
+== RAW18080 H10 closed 0B ""
