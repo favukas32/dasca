@@ -1,0 +1,535 @@
+=== ID
+uid=0(root) gid=0(root) groups=0(root)
+=== UNAME
+Linux e0a7cb51-2e3c-4703-a5db-d913a8f21a4a 6.8.0-147-generic #147-Ubuntu SMP PREEMPT_DYNAMIC Thu Sep 24 11:33:16 UTC 2026 x86_64 GNU/Linux
+Linux version 6.8.0-147-generic (buildd@lcy02-amd64-081) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #147-Ubuntu SMP PREEMPT_DYNAMIC Thu Sep 24 11:33:16 UTC 2026
+=== STATUS
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+NSpid:	148
+CapInh:	000001ffffffffff
+CapPrm:	000001ffffffffff
+CapEff:	000001ffffffffff
+CapBnd:	000001ffffffffff
+CapAmb:	000001ffffffffff
+NoNewPrivs:	0
+Seccomp:	2
+Seccomp_filters:	1
+=== CAPSH
+run.sh: line 6: capsh: command not found
+=== USERNS
+1
+2147483647
+uid=0(root) gid=0(root) groups=0(root)
+=== CGROUP
+0::/init.scope
+--p1
+0::/init.scope
+cgroup on /sys/fs/cgroup type cgroup2 (rw,nosuid,nodev,noexec,relatime,nsdelegate,memory_recursiveprot)
+total 0
+drwxr-xr-x  3 root   root    0 Jan  1 12:15 .
+drwxr-xr-x 10 nobody nogroup 0 Oct 19 16:44 ..
+-r--r--r--  1 nobody nogroup 0 Jan  1 12:15 cgroup.controllers
+-r--r--r--  1 nobody nogroup 0 Jan  1 12:15 cgroup.events
+-rw-r--r--  1 nobody nogroup 0 Jan  1 12:15 cgroup.freeze
+--w-------  1 nobody nogroup 0 Jan  1 12:15 cgroup.kill
+-rw-r--r--  1 nobody nogroup 0 Jan  1 12:15 cgroup.max.depth
+-rw-r--r--  1 nobody nogroup 0 Jan  1 12:15 cgroup.max.descendants
+-rw-r--r--  1 nobody nogroup 0 Jan  1 12:15 cgroup.pressure
+-rw-r--r--  1 root   root    0 Jan  1 12:15 cgroup.procs
+-r--r--r--  1 nobody nogroup 0 Jan  1 12:15 cgroup.stat
+-rw-r--r--  1 root   root    0 Jan  1 12:15 cgroup.subtree_control
+-rw-r--r--  1 root   root    0 Jan  1 12:15 cgroup.threads
+-rw-r--r--  1 nobody nogroup 0 Jan  1 12:15 cgroup.type
+-rw-r--r--  1 nobody nogroup 0 Jan  1 12:15 cpu.idle
+-rw-r--r--  1 nobody nogroup 0 Jan  1 12:15 cpu.max
+-rw-r--r--  1 nobody nogroup 0 Jan  1 12:15 cpu.max.burst
+=== MOUNTINFO
+72818 65884 0:499 / / rw,relatime - overlay overlay rw,lowerdir=/var/lib/docker/overlay2/l/WN7JHKVBZNTZQ6JR2JYUNXZARR:/var/lib/docker/overlay2/l/IYZUNM4UGOBX4PQXZO3PFFNXE6:/var/lib/docker/overlay2/l/RCHAKWPGV6VWYGBUOJATZZCZOO:/var/lib/docker/overlay2/l/PZ4VRLKOFE2GZUYZG3KENVHNTO:/var/lib/docker/overlay2/l/FCKP7CSIMNMDY6QWOCBYUB74WL:/var/lib/docker/overlay2/l/K2EZNIYNB7A6ZGT7DRWVAONHEJ:/var/lib/docker/overlay2/l/G33TVTVQ6TANBBUBBSGUU57X3D:/var/lib/docker/overlay2/l/UC2DM2NRRTFKSFCKL6I2CDXX4C:/var/lib/docker/overlay2/l/WZUKQ6XCB5JT77VWZHHKO6DNU3,upperdir=/var/lib/docker/overlay2/c96940f0ec26236122c73a8bce7b15751d28a104fd70ec1a00df517a10f1953a/diff,workdir=/var/lib/docker/overlay2/c96940f0ec26236122c73a8bce7b15751d28a104fd70ec1a00df517a10f1953a/work-sysbox,nouserxattr
+72799 72818 0:23 / /sys rw,nosuid,nodev,noexec,relatime - sysfs sysfs rw
+72798 72799 0:30 / /sys/fs/cgroup rw,nosuid,nodev,noexec,relatime - cgroup2 cgroup rw,nsdelegate,memory_recursiveprot
+72819 72818 0:497 / /proc rw,nosuid,nodev,noexec,relatime - proc proc rw
+72820 72818 0:505 / /dev rw,nosuid - tmpfs tmpfs rw,size=65536k,mode=755,uid=886432,gid=886432,inode64
+72821 72820 0:496 / /dev/mqueue rw,nosuid,nodev,noexec,relatime - mqueue mqueue rw
+72822 72820 0:507 / /dev/pts rw,nosuid,noexec,relatime - devpts devpts rw,gid=886437,mode=620,ptmxmode=666
+72823 72820 0:560 / /dev/shm rw,nosuid,nodev,noexec,relatime - tmpfs shm rw,size=65536k,uid=886432,gid=886432,inode64
+72839 72799 0:485 /sys/devices/virtual /sys/devices/virtual rw,nosuid,nodev,relatime - fuse sysboxfs rw,user_id=0,group_id=0,default_permissions,allow_other
+72840 72799 0:485 /sys/kernel /sys/kernel rw,nosuid,nodev,relatime - fuse sysboxfs rw,user_id=0,group_id=0,default_permissions,allow_other
+72841 72799 0:485 /sys/module/nf_conntrack/parameters /sys/module/nf_conntrack/parameters rw,nosuid,nodev,relatime - fuse sysboxfs rw,user_id=0,group_id=0,default_permissions,allow_other
+72843 72819 0:485 /proc/swaps /proc/swaps rw,nosuid,nodev,relatime - fuse sysboxfs rw,user_id=0,group_id=0,default_permissions,allow_other
+72844 72819 0:485 /proc/sys /proc/sys rw,nosuid,nodev,relatime - fuse sysboxfs rw,user_id=0,group_id=0,default_permissions,allow_other
+72847 72819 0:485 /proc/uptime /proc/uptime rw,nosuid,nodev,relatime - fuse sysboxfs rw,user_id=0,group_id=0,default_permissions,allow_other
+72852 72820 0:5 /null /dev/kmsg rw,nosuid,relatime - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72853 72820 9:1 /sysbox/devices/86be25db8b8d0f1d15ea5bf7405affe4cdcb77325a199c0410bbbaffcb70e202/dev/net/tun /dev/net/tun rw,relatime master:48 - xfs /dev/md1 rw,attr2,inode64,logbufs=8,logbsize=256k,sunit=512,swidth=512,prjquota
+72855 72818 9:1 /docker/containers/86be25db8b8d0f1d15ea5bf7405affe4cdcb77325a199c0410bbbaffcb70e202/hostname /etc/hostname rw,relatime,idmapped - xfs /dev/md1 rw,attr2,inode64,logbufs=8,logbsize=256k,sunit=512,swidth=512,prjquota
+72856 72818 9:1 /docker/containers/86be25db8b8d0f1d15ea5bf7405affe4cdcb77325a199c0410bbbaffcb70e202/hosts /etc/hosts rw,relatime,idmapped - xfs /dev/md1 rw,attr2,inode64,logbufs=8,logbsize=256k,sunit=512,swidth=512,prjquota
+72857 72818 9:1 /docker/containers/86be25db8b8d0f1d15ea5bf7405affe4cdcb77325a199c0410bbbaffcb70e202/resolv.conf /etc/resolv.conf rw,relatime,idmapped - xfs /dev/md1 rw,attr2,inode64,logbufs=8,logbsize=256k,sunit=512,swidth=512,prjquota
+72858 72818 9:0 /opt/daytona-runner/.tmp/binaries/daemon-amd64.gen-e8a28a81468e /usr/local/bin/daytona ro,relatime,idmapped - ext4 /dev/md0 rw,errors=remount-ro,stripe=64
+72859 72818 9:0 /opt/daytona-runner/.tmp/binaries/daytona-computer-use.gen-2db3e21feddd /usr/local/lib/daytona-computer-use ro,relatime,idmapped - ext4 /dev/md0 rw,errors=remount-ro,stripe=64
+72860 72818 9:1 /sysbox/rancher-k3s/86be25db8b8d0f1d15ea5bf7405affe4cdcb77325a199c0410bbbaffcb70e202 /var/lib/rancher/k3s rw,relatime,idmapped - xfs /dev/md1 rw,attr2,inode64,logbufs=8,logbsize=256k,sunit=512,swidth=512,prjquota
+72861 72818 9:1 /sysbox/rancher-rke2/86be25db8b8d0f1d15ea5bf7405affe4cdcb77325a199c0410bbbaffcb70e202 /var/lib/rancher/rke2 rw,relatime,idmapped - xfs /dev/md1 rw,attr2,inode64,logbufs=8,logbsize=256k,sunit=512,swidth=512,prjquota
+72862 72818 9:1 /sysbox/kubelet/86be25db8b8d0f1d15ea5bf7405affe4cdcb77325a199c0410bbbaffcb70e202 /var/lib/kubelet rw,relatime,idmapped - xfs /dev/md1 rw,attr2,inode64,logbufs=8,logbsize=256k,sunit=512,swidth=512,prjquota
+72863 72818 9:1 /sysbox/k0s/86be25db8b8d0f1d15ea5bf7405affe4cdcb77325a199c0410bbbaffcb70e202 /var/lib/k0s rw,relatime,idmapped - xfs /dev/md1 rw,attr2,inode64,logbufs=8,logbsize=256k,sunit=512,swidth=512,prjquota
+72864 72818 9:1 /sysbox/buildkit/86be25db8b8d0f1d15ea5bf7405affe4cdcb77325a199c0410bbbaffcb70e202 /var/lib/buildkit rw,relatime,idmapped - xfs /dev/md1 rw,attr2,inode64,logbufs=8,logbsize=256k,sunit=512,swidth=512,prjquota
+72865 72818 9:1 /sysbox/containerd/86be25db8b8d0f1d15ea5bf7405affe4cdcb77325a199c0410bbbaffcb70e202 /var/lib/containerd/io.containerd.snapshotter.v1.overlayfs rw,relatime,idmapped - xfs /dev/md1 rw,attr2,inode64,logbufs=8,logbsize=256k,sunit=512,swidth=512,prjquota
+72866 72818 9:1 /sysbox/docker/86be25db8b8d0f1d15ea5bf7405affe4cdcb77325a199c0410bbbaffcb70e202 /var/lib/docker rw,relatime,idmapped - xfs /dev/md1 rw,attr2,inode64,logbufs=8,logbsize=256k,sunit=512,swidth=512,prjquota
+72867 72818 9:0 /usr/src/linux-headers-6.8.0-147 /usr/src/linux-headers-6.8.0-147 ro,relatime,idmapped - ext4 /dev/md0 rw,errors=remount-ro,stripe=64
+72868 72818 9:0 /usr/src/linux-headers-6.8.0-147-generic /usr/src/linux-headers-6.8.0-147-generic ro,relatime,idmapped - ext4 /dev/md0 rw,errors=remount-ro,stripe=64
+72869 72818 9:0 /usr/lib/modules/6.8.0-147-generic /usr/lib/modules/6.8.0-147-generic ro,relatime,idmapped - ext4 /dev/md0 rw,errors=remount-ro,stripe=64
+72824 72820 0:5 /autofs /dev/autofs rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72825 72820 0:5 /bsg/0:3:104:0 /dev/bsg/0:3:104:0 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72854 72820 0:5 /bsg/0:3:105:0 /dev/bsg/0:3:105:0 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72870 72820 0:5 /bsg/0:3:106:0 /dev/bsg/0:3:106:0 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72871 72820 0:5 /bsg/0:3:107:0 /dev/bsg/0:3:107:0 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72872 72820 0:5 /bus/usb/001/001 /dev/bus/usb/001/001 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72873 72820 0:5 /bus/usb/002/001 /dev/bus/usb/002/001 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72874 72820 0:5 /bus/usb/003/001 /dev/bus/usb/003/001 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72875 72820 0:5 /bus/usb/003/002 /dev/bus/usb/003/002 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72876 72820 0:5 /bus/usb/003/003 /dev/bus/usb/003/003 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72877 72820 0:5 /bus/usb/003/004 /dev/bus/usb/003/004 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72878 72820 0:5 /bus/usb/003/005 /dev/bus/usb/003/005 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72879 72820 0:5 /bus/usb/004/001 /dev/bus/usb/004/001 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72880 72820 0:5 /cpu/0/cpuid /dev/cpu/0/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72881 72820 0:5 /cpu/1/cpuid /dev/cpu/1/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72882 72820 0:5 /cpu/10/cpuid /dev/cpu/10/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72883 72820 0:5 /cpu/11/cpuid /dev/cpu/11/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72884 72820 0:5 /cpu/12/cpuid /dev/cpu/12/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72888 72820 0:5 /cpu/13/cpuid /dev/cpu/13/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72889 72820 0:5 /cpu/14/cpuid /dev/cpu/14/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72890 72820 0:5 /cpu/15/cpuid /dev/cpu/15/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72891 72820 0:5 /cpu/16/cpuid /dev/cpu/16/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72892 72820 0:5 /cpu/17/cpuid /dev/cpu/17/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72893 72820 0:5 /cpu/18/cpuid /dev/cpu/18/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72894 72820 0:5 /cpu/19/cpuid /dev/cpu/19/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72895 72820 0:5 /cpu/2/cpuid /dev/cpu/2/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72896 72820 0:5 /cpu/20/cpuid /dev/cpu/20/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72897 72820 0:5 /cpu/21/cpuid /dev/cpu/21/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72898 72820 0:5 /cpu/22/cpuid /dev/cpu/22/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72899 72820 0:5 /cpu/23/cpuid /dev/cpu/23/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72900 72820 0:5 /cpu/24/cpuid /dev/cpu/24/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72901 72820 0:5 /cpu/25/cpuid /dev/cpu/25/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72902 72820 0:5 /cpu/26/cpuid /dev/cpu/26/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72903 72820 0:5 /cpu/27/cpuid /dev/cpu/27/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72951 72820 0:5 /cpu/28/cpuid /dev/cpu/28/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+72953 72820 0:5 /cpu/29/cpuid /dev/cpu/29/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73034 72820 0:5 /cpu/3/cpuid /dev/cpu/3/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73035 72820 0:5 /cpu/30/cpuid /dev/cpu/30/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73036 72820 0:5 /cpu/31/cpuid /dev/cpu/31/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73037 72820 0:5 /cpu/32/cpuid /dev/cpu/32/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73040 72820 0:5 /cpu/33/cpuid /dev/cpu/33/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73041 72820 0:5 /cpu/34/cpuid /dev/cpu/34/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73042 72820 0:5 /cpu/35/cpuid /dev/cpu/35/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73043 72820 0:5 /cpu/36/cpuid /dev/cpu/36/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73044 72820 0:5 /cpu/37/cpuid /dev/cpu/37/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73045 72820 0:5 /cpu/38/cpuid /dev/cpu/38/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73046 72820 0:5 /cpu/39/cpuid /dev/cpu/39/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73047 72820 0:5 /cpu/4/cpuid /dev/cpu/4/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73048 72820 0:5 /cpu/40/cpuid /dev/cpu/40/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73049 72820 0:5 /cpu/41/cpuid /dev/cpu/41/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73050 72820 0:5 /cpu/42/cpuid /dev/cpu/42/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73051 72820 0:5 /cpu/43/cpuid /dev/cpu/43/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73052 72820 0:5 /cpu/44/cpuid /dev/cpu/44/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73053 72820 0:5 /cpu/45/cpuid /dev/cpu/45/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73054 72820 0:5 /cpu/46/cpuid /dev/cpu/46/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73055 72820 0:5 /cpu/47/cpuid /dev/cpu/47/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73056 72820 0:5 /cpu/48/cpuid /dev/cpu/48/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73057 72820 0:5 /cpu/49/cpuid /dev/cpu/49/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73058 72820 0:5 /cpu/5/cpuid /dev/cpu/5/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73059 72820 0:5 /cpu/50/cpuid /dev/cpu/50/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73060 72820 0:5 /cpu/51/cpuid /dev/cpu/51/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73061 72820 0:5 /cpu/52/cpuid /dev/cpu/52/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73062 72820 0:5 /cpu/53/cpuid /dev/cpu/53/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73063 72820 0:5 /cpu/54/cpuid /dev/cpu/54/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73064 72820 0:5 /cpu/55/cpuid /dev/cpu/55/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73065 72820 0:5 /cpu/56/cpuid /dev/cpu/56/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73066 72820 0:5 /cpu/57/cpuid /dev/cpu/57/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73067 72820 0:5 /cpu/58/cpuid /dev/cpu/58/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73068 72820 0:5 /cpu/59/cpuid /dev/cpu/59/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73069 72820 0:5 /cpu/6/cpuid /dev/cpu/6/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73070 72820 0:5 /cpu/60/cpuid /dev/cpu/60/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73071 72820 0:5 /cpu/61/cpuid /dev/cpu/61/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73072 72820 0:5 /cpu/62/cpuid /dev/cpu/62/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73073 72820 0:5 /cpu/63/cpuid /dev/cpu/63/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73074 72820 0:5 /cpu/7/cpuid /dev/cpu/7/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73075 72820 0:5 /cpu/8/cpuid /dev/cpu/8/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73076 72820 0:5 /cpu/9/cpuid /dev/cpu/9/cpuid rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73077 72820 0:5 /cpu_dma_latency /dev/cpu_dma_latency rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73078 72820 0:5 /dma_heap/system /dev/dma_heap/system rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73079 72820 0:5 /dri/card0 /dev/dri/card0 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73080 72820 0:5 /ecryptfs /dev/ecryptfs rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73081 72820 0:5 /fb0 /dev/fb0 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73082 72820 0:5 /full /dev/full rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73083 72820 0:5 /fuse /dev/fuse rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73091 72820 0:5 /hpet /dev/hpet rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73117 72820 0:5 /hwrng /dev/hwrng rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73131 72820 0:5 /i2c-0 /dev/i2c-0 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73132 72820 0:5 /i2c-1 /dev/i2c-1 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73133 72820 0:5 /i2c-2 /dev/i2c-2 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73134 72820 0:5 /infiniband/rdma_cm /dev/infiniband/rdma_cm rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73135 72820 0:5 /input/event0 /dev/input/event0 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73245 72820 0:5 /input/mice /dev/input/mice rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73249 72820 0:5 /ipmi0 /dev/ipmi0 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73250 72820 0:5 /kvm /dev/kvm rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73251 72820 0:5 /loop-control /dev/loop-control rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73252 72820 0:5 /loop0 /dev/loop0 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73253 72820 0:5 /loop1 /dev/loop1 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73254 72820 0:5 /loop2 /dev/loop2 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73255 72820 0:5 /loop3 /dev/loop3 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73295 72820 0:5 /loop4 /dev/loop4 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73296 72820 0:5 /loop5 /dev/loop5 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73297 72820 0:5 /loop6 /dev/loop6 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73298 72820 0:5 /loop7 /dev/loop7 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73299 72820 0:5 /mapper/control /dev/mapper/control rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73300 72820 0:5 /mcelog /dev/mcelog rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73301 72820 0:5 /md0 /dev/md0 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73302 72820 0:5 /md1 /dev/md1 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73303 72820 0:5 /mem /dev/mem rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73304 72853 0:5 /net/tun /dev/net/tun rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73305 72820 0:5 /null /dev/null rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73306 72820 0:5 /port /dev/port rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73307 72820 0:5 /ppp /dev/ppp rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73308 72820 0:5 /pps0 /dev/pps0 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73309 72820 0:5 /pps1 /dev/pps1 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73310 72820 0:5 /psaux /dev/psaux rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73311 72820 0:5 /ptp0 /dev/ptp0 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73312 72820 0:5 /ptp1 /dev/ptp1 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73313 72820 0:5 /ptp2 /dev/ptp2 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73314 72820 0:5 /ptp3 /dev/ptp3 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73315 72820 0:5 /random /dev/random rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73316 72820 0:5 /rfkill /dev/rfkill rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73317 72820 0:5 /rtc0 /dev/rtc0 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73318 72820 0:5 /sda /dev/sda rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73319 72820 0:5 /sda1 /dev/sda1 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73320 72820 0:5 /sdb /dev/sdb rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73321 72820 0:5 /sdb1 /dev/sdb1 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73322 72820 0:5 /sdc /dev/sdc rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73323 72820 0:5 /sdc1 /dev/sdc1 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73324 72820 0:5 /sdc2 /dev/sdc2 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73325 72820 0:5 /sdd /dev/sdd rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73326 72820 0:5 /sdd1 /dev/sdd1 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73327 72820 0:5 /sdd2 /dev/sdd2 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73328 72820 0:5 /sg0 /dev/sg0 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73329 72820 0:5 /sg1 /dev/sg1 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73330 72820 0:5 /sg2 /dev/sg2 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73331 72820 0:5 /sg3 /dev/sg3 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73332 72820 0:5 /snapshot /dev/snapshot rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73333 72820 0:5 /tpm0 /dev/tpm0 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73334 72820 0:5 /tpmrm0 /dev/tpmrm0 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73335 72820 0:5 /tty /dev/tty rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73336 72820 0:5 /tty0 /dev/tty0 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73337 72820 0:5 /tty1 /dev/tty1 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73338 72820 0:5 /tty10 /dev/tty10 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73339 72820 0:5 /tty11 /dev/tty11 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73340 72820 0:5 /tty12 /dev/tty12 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73341 72820 0:5 /tty13 /dev/tty13 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73342 72820 0:5 /tty14 /dev/tty14 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73343 72820 0:5 /tty15 /dev/tty15 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73344 72820 0:5 /tty16 /dev/tty16 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73345 72820 0:5 /tty17 /dev/tty17 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73346 72820 0:5 /tty18 /dev/tty18 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73347 72820 0:5 /tty19 /dev/tty19 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73348 72820 0:5 /tty2 /dev/tty2 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73349 72820 0:5 /tty20 /dev/tty20 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73350 72820 0:5 /tty21 /dev/tty21 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73351 72820 0:5 /tty22 /dev/tty22 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73352 72820 0:5 /tty23 /dev/tty23 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73353 72820 0:5 /tty24 /dev/tty24 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73354 72820 0:5 /tty25 /dev/tty25 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73355 72820 0:5 /tty26 /dev/tty26 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73356 72820 0:5 /tty27 /dev/tty27 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73357 72820 0:5 /tty28 /dev/tty28 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73358 72820 0:5 /tty29 /dev/tty29 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73359 72820 0:5 /tty3 /dev/tty3 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73360 72820 0:5 /tty30 /dev/tty30 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73361 72820 0:5 /tty31 /dev/tty31 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73362 72820 0:5 /tty32 /dev/tty32 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73363 72820 0:5 /tty33 /dev/tty33 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73364 72820 0:5 /tty34 /dev/tty34 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73365 72820 0:5 /tty35 /dev/tty35 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73366 72820 0:5 /tty36 /dev/tty36 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73367 72820 0:5 /tty37 /dev/tty37 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73368 72820 0:5 /tty38 /dev/tty38 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73369 72820 0:5 /tty39 /dev/tty39 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73370 72820 0:5 /tty4 /dev/tty4 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73371 72820 0:5 /tty40 /dev/tty40 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73372 72820 0:5 /tty41 /dev/tty41 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73373 72820 0:5 /tty42 /dev/tty42 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73374 72820 0:5 /tty43 /dev/tty43 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73375 72820 0:5 /tty44 /dev/tty44 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73376 72820 0:5 /tty45 /dev/tty45 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73377 72820 0:5 /tty46 /dev/tty46 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73378 72820 0:5 /tty47 /dev/tty47 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73379 72820 0:5 /tty48 /dev/tty48 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73380 72820 0:5 /tty49 /dev/tty49 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73381 72820 0:5 /tty5 /dev/tty5 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73382 72820 0:5 /tty50 /dev/tty50 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73383 72820 0:5 /tty51 /dev/tty51 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73384 72820 0:5 /tty52 /dev/tty52 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73385 72820 0:5 /tty53 /dev/tty53 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73386 72820 0:5 /tty54 /dev/tty54 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73387 72820 0:5 /tty55 /dev/tty55 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73388 72820 0:5 /tty56 /dev/tty56 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73389 72820 0:5 /tty57 /dev/tty57 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73404 72820 0:5 /tty58 /dev/tty58 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73474 72820 0:5 /tty59 /dev/tty59 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73617 72820 0:5 /tty6 /dev/tty6 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73696 72820 0:5 /tty60 /dev/tty60 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73697 72820 0:5 /tty61 /dev/tty61 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73702 72820 0:5 /tty62 /dev/tty62 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73704 72820 0:5 /tty63 /dev/tty63 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73925 72820 0:5 /tty7 /dev/tty7 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73926 72820 0:5 /tty8 /dev/tty8 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73981 72820 0:5 /tty9 /dev/tty9 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73987 72820 0:5 /ttyS0 /dev/ttyS0 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73988 72820 0:5 /ttyS1 /dev/ttyS1 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73989 72820 0:5 /ttyS10 /dev/ttyS10 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+73999 72820 0:5 /ttyS11 /dev/ttyS11 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74000 72820 0:5 /ttyS12 /dev/ttyS12 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74001 72820 0:5 /ttyS13 /dev/ttyS13 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74002 72820 0:5 /ttyS14 /dev/ttyS14 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74003 72820 0:5 /ttyS15 /dev/ttyS15 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74004 72820 0:5 /ttyS16 /dev/ttyS16 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74005 72820 0:5 /ttyS17 /dev/ttyS17 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74006 72820 0:5 /ttyS18 /dev/ttyS18 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74007 72820 0:5 /ttyS19 /dev/ttyS19 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74008 72820 0:5 /ttyS2 /dev/ttyS2 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74009 72820 0:5 /ttyS20 /dev/ttyS20 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74010 72820 0:5 /ttyS21 /dev/ttyS21 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74014 72820 0:5 /ttyS22 /dev/ttyS22 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74015 72820 0:5 /ttyS23 /dev/ttyS23 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74016 72820 0:5 /ttyS24 /dev/ttyS24 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74017 72820 0:5 /ttyS25 /dev/ttyS25 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74018 72820 0:5 /ttyS26 /dev/ttyS26 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74019 72820 0:5 /ttyS27 /dev/ttyS27 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74020 72820 0:5 /ttyS28 /dev/ttyS28 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74021 72820 0:5 /ttyS29 /dev/ttyS29 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74022 72820 0:5 /ttyS3 /dev/ttyS3 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74023 72820 0:5 /ttyS30 /dev/ttyS30 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74024 72820 0:5 /ttyS31 /dev/ttyS31 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74025 72820 0:5 /ttyS4 /dev/ttyS4 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74026 72820 0:5 /ttyS5 /dev/ttyS5 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74027 72820 0:5 /ttyS6 /dev/ttyS6 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74028 72820 0:5 /ttyS7 /dev/ttyS7 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74029 72820 0:5 /ttyS8 /dev/ttyS8 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74030 72820 0:5 /ttyS9 /dev/ttyS9 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74031 72820 0:5 /ttyprintk /dev/ttyprintk rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74133 72820 0:5 /udmabuf /dev/udmabuf rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74136 72820 0:5 /uinput /dev/uinput rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74187 72820 0:5 /urandom /dev/urandom rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74336 72820 0:5 /userfaultfd /dev/userfaultfd rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74337 72820 0:5 /vcs /dev/vcs rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74338 72820 0:5 /vcs1 /dev/vcs1 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74339 72820 0:5 /vcs2 /dev/vcs2 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74340 72820 0:5 /vcs3 /dev/vcs3 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74341 72820 0:5 /vcs4 /dev/vcs4 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74342 72820 0:5 /vcs5 /dev/vcs5 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74343 72820 0:5 /vcs6 /dev/vcs6 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74344 72820 0:5 /vcsa /dev/vcsa rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74345 72820 0:5 /vcsa1 /dev/vcsa1 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74346 72820 0:5 /vcsa2 /dev/vcsa2 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74347 72820 0:5 /vcsa3 /dev/vcsa3 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74348 72820 0:5 /vcsa4 /dev/vcsa4 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74349 72820 0:5 /vcsa5 /dev/vcsa5 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74350 72820 0:5 /vcsa6 /dev/vcsa6 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74351 72820 0:5 /vcsu /dev/vcsu rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74352 72820 0:5 /vcsu1 /dev/vcsu1 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74353 72820 0:5 /vcsu2 /dev/vcsu2 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74354 72820 0:5 /vcsu3 /dev/vcsu3 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74355 72820 0:5 /vcsu4 /dev/vcsu4 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74356 72820 0:5 /vcsu5 /dev/vcsu5 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74357 72820 0:5 /vcsu6 /dev/vcsu6 rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74358 72820 0:5 /vga_arbiter /dev/vga_arbiter rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74359 72820 0:5 /wmi/dell-smbios /dev/wmi/dell-smbios rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+74360 72820 0:5 /zero /dev/zero rw,nosuid,relatime master:2 - devtmpfs udev rw,size=395788852k,nr_inodes=98947213,mode=755,inode64
+69139 72844 0:572 / /proc/sys/fs/binfmt_misc rw,nosuid,nodev,noexec,relatime - binfmt_misc binfmt_misc rw
+=== NS
+/proc/1/ns:
+total 0
+dr-x--x--x 2 root root 0 Jan  1 12:16 .
+dr-xr-xr-x 9 root root 0 Jan  1 12:15 ..
+lrwxrwxrwx 1 root root 0 Jan  1 12:16 cgroup -> cgroup:[4026538986]
+lrwxrwxrwx 1 root root 0 Jan  1 12:16 ipc -> ipc:[4026538885]
+lrwxrwxrwx 1 root root 0 Jan  1 12:16 mnt -> mnt:[4026538883]
+lrwxrwxrwx 1 root root 0 Jan  1 12:16 net -> net:[4026538887]
+lrwxrwxrwx 1 root root 0 Jan  1 12:16 pid -> pid:[4026538886]
+lrwxrwxrwx 1 root root 0 Jan  1 12:16 pid_for_children -> pid:[4026538886]
+lrwxrwxrwx 1 root root 0 Jan  1 12:16 time -> time:[4026538985]
+lrwxrwxrwx 1 root root 0 Jan  1 12:16 time_for_children -> time:[4026538985]
+lrwxrwxrwx 1 root root 0 Jan  1 12:16 user -> user:[4026537648]
+lrwxrwxrwx 1 root root 0 Jan  1 12:16 uts -> uts:[4026538884]
+
+/proc/self/ns:
+total 0
+dr-x--x--x 2 root root 0 Jan  1 12:16 .
+dr-xr-xr-x 9 root root 0 Jan  1 12:16 ..
+lrwxrwxrwx 1 root root 0 Jan  1 12:16 cgroup -> cgroup:[4026538986]
+=== PROC
+1 104 110 111 112 113 141 144 206 207 208 
+run.sh: line 19: ps: command not found
+=== PROC1
+/usr/local/bin/daytona sleep infinity 
+bin
+boot
+dev
+etc
+home
+lib
+lib64
+media
+mnt
+opt
+proc
+root
+run
+sbin
+srv
+sys
+tmp
+usr
+var
+=== DEV
+total 0
+drwxr-xr-x 15 root   root          4060 Jan  1 12:15 .
+drwxr-xr-x  1 root   root            71 Jan  1 12:16 ..
+crw-r--r--  1 nobody nogroup  10,   235 Oct 18 15:27 autofs
+drwxr-xr-x  2 root   root           120 Jan  1 12:15 bsg
+drwxr-xr-x  3 root   root            60 Jan  1 12:15 bus
+lrwxrwxrwx  1 root   root            11 Jan  1 12:15 core -> /proc/kcore
+drwxr-xr-x 66 root   root          1320 Jan  1 12:15 cpu
+crw-------  1 nobody nogroup  10,   260 Oct 18 15:27 cpu_dma_latency
+drwxr-xr-x  2 root   root            60 Jan  1 12:15 dma_heap
+drwxr-xr-x  2 root   root            60 Jan  1 12:15 dri
+crw-------  1 nobody nogroup  10,   258 Oct 18 15:27 ecryptfs
+crw-rw----  1 nobody nogroup  29,     0 Oct 18 15:27 fb0
+lrwxrwxrwx  1 root   root            13 Jan  1 12:15 fd -> /proc/self/fd
+crw-rw-rw-  1 nobody nogroup   1,     7 Oct 18 15:27 full
+crw-rw-rw-  1 nobody nogroup  10,   229 Dec 24 06:18 fuse
+crw-------  1 nobody nogroup  10,   228 Oct 18 15:27 hpet
+crw-------  1 nobody nogroup  10,   183 Oct 18 15:27 hwrng
+crw-------  1 nobody nogroup  89,     0 Oct 18 15:27 i2c-0
+crw-------  1 nobody nogroup  89,     1 Oct 18 15:27 i2c-1
+crw-------  1 nobody nogroup  89,     2 Oct 18 15:27 i2c-2
+drwxr-xr-x  2 root   root            60 Jan  1 12:15 infiniband
+drwxr-xr-x  2 root   root            80 Jan  1 12:15 input
+crw-------  1 nobody nogroup 240,     0 Oct 18 15:27 ipmi0
+crw-rw-rw-  1 nobody nogroup   1,     3 Nov 21 11:54 kmsg
+crw-rw----  1 nobody nogroup  10,   232 Dec 31 14:57 kvm
+crw-rw----  1 nobody nogroup  10,   237 Dec 24 06:18 loop-control
+brw-rw----  1 nobody nogroup   7,     0 Oct 18 15:27 loop0
+brw-rw----  1 nobody nogroup   7,     1 Oct 18 15:27 loop1
+brw-rw----  1 nobody nogroup   7,     2 Oct 18 15:27 loop2
+ls: cannot access '/dev/nvme*': No such file or directory
+ls: cannot access '/dev/vda*': No such file or directory
+ls: cannot access '/dev/xvd*': No such file or directory
+crw-rw---- 1 nobody nogroup 10, 232 Dec 31 14:57 /dev/kvm
+crw-r----- 1 nobody nogroup  1,   1 Oct 18 15:27 /dev/mem
+brw-rw---- 1 nobody nogroup  8,   0 Oct 18 15:27 /dev/sda
+=== CAPTESTS
+MOUNT_TMPFS_OK
+BIND_OK
+=== CORE
+core
+CORE_WRITABLE
+/sbin/modprobe
+0
+=== APPARMOR
+unconfined
+Y
+=== SOCK
+lrwxrwxrwx 1 root root  4 Apr 21  2026 /var/run -> /run
+
+/run:
+total 0
+drwxr-xr-x 1 root root 27 Jan  1 12:16 .
+drwxr-xr-x 1 root root 86 Jan  1 12:16 ..
+drwxrwxrwt 2 root root 10 Apr 21  2026 lock
+drwxr-xr-x 2 root root 10 Jan  1 12:16 mount
+run.sh: line 40: ss: command not found
+=== NET
+Iface	Destination	Gateway 	Flags	RefCnt	Use	Metric	Mask		MTU	Window	IRTT                                                       
+eth0	00000000	010014AC	0003	0	0	0	00000000	0	0	0                                                                               
+eth0	000014AC	00000000	0001	0	0	0	0000FFFF	0	0	0                                                                               
+127.0.0.1	localhost
+::1	localhost ip6-localhost ip6-loopback
+fe00::	ip6-localnet
+ff00::	ip6-mcastprefix
+ff02::1	ip6-allnodes
+ff02::2	ip6-allrouters
+172.20.0.50	e0a7cb51-2e3c-4703-a5db-d913a8f21a4a
+172.20.0.50 
+=== BINS
+/usr/bin/unshare
+/usr/bin/nsenter
+/usr/bin/mount
+/usr/bin/perl
+/usr/local/bin/node
+/usr/bin/curl
+=== FS
+nodev	sysfs
+nodev	tmpfs
+nodev	proc
+nodev	cgroup
+nodev	cgroup2
+nodev	cpuset
+nodev	devtmpfs
+nodev	configfs
+nodev	debugfs
+nodev	tracefs
+nodev	securityfs
+nodev	sockfs
+nodev	bpf
+nodev	pipefs
+nodev	ramfs
+nodev	hugetlbfs
+nodev	devpts
+	ext3
+	ext2
+	ext4
+	squashfs
+	vfat
+nodev	ecryptfs
+	fuseblk
+nodev	fuse
+nodev	fusectl
+nodev	efivarfs
+nodev	mqueue
+nodev	resctrl
+nodev	pstore
+=== HOSTPATHS
+ls: cannot access '/host': No such file or directory
+ls: cannot access '/var/run/docker.sock': No such file or directory
+ls: cannot access '/run/containerd': No such file or directory
+ls: cannot access '/run/docker.sock': No such file or directory
+/media:
+total 0
+drwxr-xr-x 2 root root  6 Apr 21  2026 .
+drwxr-xr-x 1 root root 86 Jan  1 12:16 ..
+
+/mnt:
+total 0
+drwxr-xr-x 2 root root  6 Apr 21  2026 .
+drwxr-xr-x 1 root root 86 Jan  1 12:16 ..
+
+/var/lib/docker:
+total 0
+drwx------ 2 root root  10 Jan  1 12:15 .
+drwxr-xr-x 1 root root 123 Jan  1 12:15 ..
+=== DAYTONA
+-rwxr-xr-x 1 root root 46878882 Dec 23 16:42 /usr/local/bin/daytona
+-rwxr-xr-x 1 root root 32345224 Dec 23 16:42 /usr/local/lib/daytona-computer-use
+
+/root/.daytona:
+total 0
+drwxr-xr-x 3 root root 30 Jan  1 12:15 .
+drwx------ 1 root root 46 Jan  1 12:15 ..
+drwxr-xr-x 3 root root 32 Jan  1 12:15 sessions
+total 8
+drwx------ 1 root root  46 Jan  1 12:15 .
+drwxr-xr-x 1 root root  86 Jan  1 12:16 ..
+-rw-r--r-- 1 root root 571 Apr 10  2021 .bashrc
+drwxr-xr-x 3 root root  35 Jan  1 11:30 .cache
+drwxr-xr-x 3 root root  30 Jan  1 12:15 .daytona
+drwxr-xr-x 4 root root  88 Jan  1 11:30 .npm
+-rw-r--r-- 1 root root 161 Jul  9  2019 .profile
+drwxr-xr-x 5 root root 183 Jan  1 12:16 repo
+=== DONE
