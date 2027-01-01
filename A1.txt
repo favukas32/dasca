@@ -1,0 +1,243 @@
+25130 A1.txt
+DAYTONA_AMD_KFD_TOPOLOGY_WAIT=
+DAYTONA_ORGANIZATION_ID=a1bfba77-6efc-4801-85b2-ff3b284792ca
+DAYTONA_OTEL_ENDPOINT=https://otel-collector.app.daytona.io
+DAYTONA_REGION_ID=us
+DAYTONA_SANDBOX_ID=06398161-6ab8-45bf-a0cc-0b6b663b5a68
+DAYTONA_SANDBOX_SNAPSHOT=cr.app.daytona.io/sbox/daytona-46c0da740c77e319e75ee69cef53cf8dde455097f177cc218115e46aff10271e:daytona
+DAYTONA_SANDBOX_USER=daytona
+HOME=/root
+HOSTNAME=06398161-6ab8-45bf-a0cc-0b6b663b5a68
+NODE_VERSION=20.20.2
+OLDPWD=/root/repo
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+PLAYWRIGHT_BROWSERS_PATH=/ms-playwright
+PWD=/root/repo
+SHLVL=2
+YARN_VERSION=1.22.22
+_=/usr/bin/env
+=== LOGSTAT
+-rw-r--r-- 1 root root 8502 Jan  1 12:31 /tmp/daytona-daemon.log
+  22 8502 /tmp/daytona-daemon.log
+=== LOG_HEAD
+time=2027-01-01T12:31:08.505Z level=INFO msg="Starting recording dashboard" component=recordings_dashboard port=33333
+time=2027-01-01T12:31:08.505Z level=INFO msg="Starting ssh server" component=ssh_server port=22220
+time=2027-01-01T12:31:08.505Z level=INFO msg="Starting terminal server on http://localhost:22222"
+time=2027-01-01T12:31:08.506Z level=WARN msg="Computer-Use unavailable" component=toolbox_server error="failed to start computer-use plugin - detailed error\n[type]: dependency - [error]: Computer-use plugin requires X11 runtime libraries that are not available (missing: libXtst) - [details]: To enable computer-use functionality, install the required dependencies:\n\nFor Ubuntu/Debian:\n  sudo apt-get update && sudo apt-get install -y \\\\\n    libx11-6 libxrandr2 libxext6 libxrender1 libxfixes3 libxss1 libxtst6 libxi6 libxinerama1 \\\\\n    xvfb x11vnc novnc xfce4 xfce4-terminal dbus-x11\n\nFor CentOS/RHEL/Fedora:\n  sudo yum install -y libX11 libXrandr libXext libXrender libXfixes libXScrnSaver libXtst libXi libXinerama \\\\\n    xorg-x11-server-Xvfb x11vnc novnc xfce4 xfce4-terminal dbus-x11\n\nFor Alpine:\n  apk add --no-cache \\\\\n    libx11 libxrandr libxext libxrender libxfixes libxss libxtst libxi libxinerama \\\\\n    xvfb x11vnc novnc xfce4 xfce4-terminal dbus-x11\n\nRaw error output: /usr/local/lib/daytona-computer-use: error while loading shared libraries: libXtst.so.6: cannot open shared object file: No such file or directory\n\n\nNote: Computer-use features will be disabled until dependencies are installed."
+time=2027-01-01T12:31:08.507Z level=INFO msg="Continuing without computer-use functionality..." component=toolbox_server
+time=2027-01-01T12:31:08.521Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:31:08.521Z request.method=GET request.host=172.20.0.62:2280 request.path=/version request.query="" request.params=map[] request.route=/version request.referer="" request.ip=172.20.0.1 request.length=0 response.time=2027-01-01T12:31:08.521Z response.latency=63.729µs response.status=200 response.length=75 id=276ed731-a295-4a5d-98a9-12738bdfa376
+time=2027-01-01T12:31:08.538Z level=INFO msg="Detected container limits" component=toolbox_server cpu_cores=1 memory_bytes=1073741824 memory_gb=1
+time=2027-01-01T12:31:08.538Z level=INFO msg="Detected filesystem" component=toolbox_server total_gb=3 used_gb=2.288818359375e-05 available_gb=2.9999771118164062
+time=2027-01-01T12:31:08.538Z level=INFO msg="Starting host metrics collection" component=toolbox_server
+time=2027-01-01T12:31:08.541Z level=INFO msg="Telemetry initialized successfully" component=toolbox_server serviceName=sandbox-06398161-6ab8-45bf-a0cc-0b6b663b5a68
+time=2027-01-01T12:31:08.542Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:31:08.522Z request.method=POST request.host=172.20.0.62:2280 request.path=/init request.query="" request.params=map[] request.route=/init request.referer="" request.ip=172.20.0.1 request.length=44 response.time=2027-01-01T12:31:08.542Z response.latency=19.715062ms response.status=200 response.length=67 id=4b616a2e-edc4-4a9a-ade8-80c425d7da03
+time=2027-01-01T12:31:08.976Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:31:08.976Z request.method=GET request.host=172.20.0.62:2280 request.path=/user-home-dir request.query="" request.params=map[] request.route=/user-home-dir request.referer="" request.ip=89.167.79.8 request.length=0 response.time=2027-01-01T12:31:08.976Z response.latency=37.57µs response.status=200 response.length=15 id=d99adebe-834b-4cbf-9e53-2663e0851115
+time=2027-01-01T12:31:09.432Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:31:09.150Z request.method=POST request.host=172.20.0.62:2280 request.path=/git/clone request.query="" request.params=map[] request.route=/git/clone request.referer="" request.ip=89.167.79.8 request.length=496 response.time=2027-01-0=== LOG_TAIL
+time=2027-01-01T12:31:08.505Z level=INFO msg="Starting recording dashboard" component=recordings_dashboard port=33333
+time=2027-01-01T12:31:08.505Z level=INFO msg="Starting ssh server" component=ssh_server port=22220
+time=2027-01-01T12:31:08.505Z level=INFO msg="Starting terminal server on http://localhost:22222"
+time=2027-01-01T12:31:08.506Z level=WARN msg="Computer-Use unavailable" component=toolbox_server error="failed to start computer-use plugin - detailed error\n[type]: dependency - [error]: Computer-use plugin requires X11 runtime libraries that are not available (missing: libXtst) - [details]: To enable computer-use functionality, install the required dependencies:\n\nFor Ubuntu/Debian:\n  sudo apt-get update && sudo apt-get install -y \\\\\n    libx11-6 libxrandr2 libxext6 libxrender1 libxfixes3 libxss1 libxtst6 libxi6 libxinerama1 \\\\\n    xvfb x11vnc novnc xfce4 xfce4-terminal dbus-x11\n\nFor CentOS/RHEL/Fedora:\n  sudo yum install -y libX11 libXrandr libXext libXrender libXfixes libXScrnSaver libXtst libXi libXinerama \\\\\n    xorg-x11-server-Xvfb x11vnc novnc xfce4 xfce4-terminal dbus-x11\n\nFor Alpine:\n  apk add --no-cache \\\\\n    libx11 libxrandr libxext libxrender libxfixes libxss libxtst libxi libxinerama \\\\\n    xvfb x11vnc novnc xfce4 xfce4-terminal dbus-x11\n\nRaw error output: /usr/local/lib/daytona-computer-use: error while loading shared libraries: libXtst.so.6: cannot open shared object file: No such file or directory\n\n\nNote: Computer-use features will be disabled until dependencies are installed."
+time=2027-01-01T12:31:08.507Z level=INFO msg="Continuing without computer-use functionality..." component=toolbox_server
+time=2027-01-01T12:31:08.521Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:31:08.521Z request.method=GET request.host=172.20.0.62:2280 request.path=/version request.query="" request.params=map[] request.route=/version request.referer="" request.ip=172.20.0.1 request.length=0 response.time=2027-01-01T12:31:08.521Z response.latency=63.729µs response.status=200 response.length=75 id=276ed731-a295-4a5d-98a9-12738bdfa376
+time=2027-01-01T12:31:08.538Z level=INFO msg="Detected container limits" component=toolbox_server cpu_cores=1 memory_bytes=1073741824 memory_gb=1
+time=2027-01-01T12:31:08.538Z level=INFO msg="Detected filesystem" component=toolbox_server total_gb=3 used_gb=2.288818359375e-05 available_gb=2.9999771118164062
+time=2027-01-01T12:31:08.538Z level=INFO msg="Starting host metrics collection" component=toolbox_server
+time=2027-01-01T12:31:08.541Z level=INFO msg="Telemetry initialized successfully" component=toolbox_server serviceName=sandbox-06398161-6ab8-45bf-a0cc-0b6b663b5a68
+time=2027-01-01T12:31:08.542Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:31:08.522Z request.method=POST request.host=172.20.0.62:2280 request.path=/init request.query="" request.params=map[] request.route=/init request.referer="" request.ip=172.20.0.1 request.length=44 response.time=2027-01-01T12:31:08.542Z response.latency=19.715062ms response.status=200 response.length=67 id=4b616a2e-edc4-4a9a-ade8-80c425d7da03
+time=2027-01-01T12:31:08.976Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:31:08.976Z request.method=GET request.host=172.20.0.62:2280 request.path=/user-home-dir request.query="" request.params=map[] request.route=/user-home-dir request.referer="" request.ip=89.167.79.8 request.length=0 response.time=2027-01-01T12:31:08.976Z response.latency=37.57µs response.status=200 response.length=15 id=d99adebe-834b-4cbf-9e53-2663e0851115
+time=2027-01-01T12:31:09.432Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:31:09.150Z request.method=POST request.host=172.20.0.62:2280 request.path=/git/clone request.query="" request.params=map[] request.route=/git/clone request.referer="" request.ip=89.167.79.8 request.length=496 response.time=2027-01-01T12:31:09.432Z response.latency=281.319434ms response.status=200 response.length=0 id=43d8da0e-ef8d-4796-9c07-d85e11c23f52
+time=2027-01-01T12:31:09.610Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:31:09.601Z request.method=POST request.host=172.20.0.62:2280 request.path=/process/execute request.query="" request.params=map[] request.route=/process/execute request.referer="" request.ip=89.167.79.8 request.length=121 response.time=2027-01-01T12:31:09.610Z response.latency=8.801092ms response.status=200 response.length=26 id=e5b1fc54-f6a3-45f2-a698-d50ccd1e867d
+time=2027-01-01T12:31:09.773Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:31:09.773Z request.method=POST request.host=172.20.0.62:2280 request.path=/files/bulk-download request.query="" request.params=map[] request.route=/files/bulk-download request.referer="" request.ip=89.167.79.8 request.length=52 response.time=2027-01-01T12:31:09.773Z response.latency=760.296µs response.status=200 response.length=459 id=10805275-d1cb-4638-a80e-06b7e6cd95b9
+time=2027-01-01T12:31:09.947Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:31:09.939Z request.method=POST request.host=172.20.0.62:2280 request.path=/process/execute request.query="" request.params=map[] request.route=/process/execute request.referer="" request.ip=89.167.79.8 request.length=79 response.time=2027-01-01T12:31:09.947Z response.latency=8.362005ms response.status=200 response.length=68 id=5663a39e-8438-495d-a9a7-956f11a4a554
+time=2027-01-01T12:31:10.117Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:31:10.110Z request.method=POST request.host=172.20.0.62:2280 request.path=/git/branches request.query="" request.params=map[] request.route=/git/branches request.referer="" request.ip=89.167.79.8 request.length=85 response.time=2027-01-01T12:31:10.117Z response.latency=7.203601ms response.status=201 response.length=0 id=5610aea4-82af-46d0-89ea-6aaedcf7179b
+time=2027-01-01T12:31:10.284Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:31:10.278Z request.method=POST request.host=172.20.0.62:2280 request.path=/process/execute request.query="" request.params=map[] request.route=/process/execute request.referer="" request.ip=89.167.79.8 request.length=182 response.time=2027-01-01T12:31:10.284Z response.latency=5.807088ms response.status=200 response.length=75 id=b8e4969d-e838-4075-bbed-21bf7fbcc286
+time=2027-01-01T12:31:10.448Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:31:10.448Z request.method=POST request.host=172.20.0.62:2280 request.path=/files/bulk-download request.query="" request.params=map[] request.route=/files/bulk-download request.referer="" request.ip=89.167.79.8 request.length=34 response.time=2027-01-01T12:31:10.448Z response.latency=250.229µs response.status=200 response.length=435 id=20eb558f-14f0-42bb-ad1b-8afc44891fa3
+time=2027-01-01T12:31:10.611Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:31:10.611Z request.method=POST request.host=172.20.0.62:2280 request.path=/files/bulk-download request.query="" request.params=map[] request.route=/files/bulk-download request.referer="" request.ip=89.167.79.8 request.length=40 response.time=2027-01-01T12:31:10.611Z response.latency=234.749µs response.status=200 response.length=459 id=0ee7050a-83c2-4606-b553-14ac21189461
+time=2027-01-01T12:31:10.772Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:31:10.771Z request.method=POST request.host=172.20.0.62:2280 request.path=/files/bulk-download request.query="" request.params=map[] request.route=/files/bulk-download request.referer="" request.ip=89.167.79.8 request.length=37 response.time=2027-01-01T12:31:10.772Z response.latency=296.968µs response.status=200 response.length=447 id=6e36929c-3d8e-4ff9-96c5-c63a27f65599
+time=2027-01-01T12:31:10.931Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:31:10.931Z request.method=POST request.host=172.20.0.62:2280 request.path=/files/bulk-download request.query="" request.params=map[] request.route=/files/bulk-download request.referer="" request.ip=89.167.79.8 request.length=56 response.time=2027-01-01T12:31:10.931Z response.latency=163.189µs response.status=200 response.length=525 id=1dab64a9-eab4-4775-a4fa-17172cf19f54
+=== LOG_PATHS
+=== LOG_TOK
+=== PS
+run.sh: line 8: ps: command not found
+=== LISTEN
+=== CMD
+run.sh: line 10: /proc/162/cmdline: No such file or directory
+run.sh: line 10: /proc/163/cmdline: No such file or directory
+run.sh: line 10: /proc/164/cmdline: No such file or directory
+P1 /usr/local/bin/daytona sleep infinity 
+P103 /usr/bin/bash 
+P109 /usr/bin/bash 
+P110 /usr/bin/bash 
+P111 tail -f /dev/null 
+P114 sleep infinity 
+P138 /usr/bin/bash 
+P141 bash run.sh 
+P160 bash run.sh 
+P161 head -60 
+=== ENVS
+E1 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin|HOSTNAME=06398161-6ab8-45bf-a0cc-0b6b663b5a68|DAYTONA_SANDBOX_ID=06398161-6ab8-45bf-a0cc-0b6b663b5a68|DAYTONA_SANDBOX_SNAPSHOT=cr.app.daytona.io/sbox/daytona-46c0da740c77e319e75ee69cef53cf8dde455097f177cc218115e46aff10271e:daytona|DAYTONA_SANDBOX_USER=daytona|DAYTONA_AMD_KFD_TOPOLOGY_WAIT=|DAYTONA_OTEL_ENDPOINT=https://otel-collector.app.daytona.io|DAYTONA_ORGANIZATION_ID=a1bfba77-6efc-4801-85b2-ff3b284792ca|DAYTONA_REGION_ID=us|NODE_VERSION=20.20.2|YARN_VERSION=1.22.22|PLAYWRIGHT_BROWSERS_PATH=/ms-playwright|HOME=/root|
+E103 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin|HOSTNAME=06398161-6ab8-45bf-a0cc-0b6b663b5a68|DAYTONA_SANDBOX_ID=06398161-6ab8-45bf-a0cc-0b6b663b5a68|DAYTONA_SANDBOX_SNAPSHOT=cr.app.daytona.io/sbox/daytona-46c0da740c77e319e75ee69cef53cf8dde455097f177cc218115e46aff10271e:daytona|DAYTONA_SANDBOX_USER=daytona|DAYTONA_AMD_KFD_TOPOLOGY_WAIT=|DAYTONA_OTEL_ENDPOINT=https://otel-collector.app.daytona.io|DAYTONA_ORGANIZATION_ID=a1bfba77-6efc-4801-85b2-ff3b284792ca|DAYTONA_REGION_ID=us|NODE_VERSION=20.20.2|YARN_VERSION=1.22.22|PLAYWRIGHT_BROWSERS_PATH=/ms-playwright|HOME=/root|
+E109 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin|HOSTNAME=06398161-6ab8-45bf-a0cc-0b6b663b5a68|DAYTONA_SANDBOX_ID=06398161-6ab8-45bf-a0cc-0b6b663b5a68|DAYTONA_SANDBOX_SNAPSHOT=cr.app.daytona.io/sbox/daytona-46c0da740c77e319e75ee69cef53cf8dde455097f177cc218115e46aff10271e:daytona|DAYTONA_SANDBOX_USER=daytona|DAYTONA_AMD_KFD_TOPOLOGY_WAIT=|DAYTONA_OTEL_ENDPOINT=https://otel-collector.app.daytona.io|DAYTONA_ORGANIZATION_ID=a1bfba77-6efc-4801-85b2-ff3b284792ca|DAYTONA_REGION_ID=us|NODE_VERSION=20.20.2|YARN_VERSION=1.22.22|PLAYWRIGHT_BROWSERS_PATH=/ms-playwright|HOME=/root|
+E110 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin|HOSTNAME=06398161-6ab8-45bf-a0cc-0b6b663b5a68|DAYTONA_SANDBOX_ID=06398161-6ab8-45bf-a0cc-0b6b663b5a68|DAYTONA_SANDBOX_SNAPSHOT=cr.app.daytona.io/sbox/daytona-46c0da740c77e319e75ee69cef53cf8dde455097f177cc218115e46aff10271e:daytona|DAYTONA_SANDBOX_USER=daytona|DAYTONA_AMD_KFD_TOPOLOGY_WAIT=|DAYTONA_OTEL_ENDPOINT=https://otel-collector.app.daytona.io|DAYTONA_ORGANIZATION_ID=a1bfba77-6efc-4801-85b2-ff3b284792ca|DAYTONA_REGION_ID=us|NODE_VERSION=20.20.2|YARN_VERSION=1.22.22|PLAYWRIGHT_BROWSERS_PATH=/ms-playwright|HOME=/root|
+E111 DAYTONA_SANDBOX_SNAPSHOT=cr.app.daytona.io/sbox/daytona-46c0da740c77e319e75ee69cef53cf8dde455097f177cc218115e46aff10271e:daytona|HOSTNAME=06398161-6ab8-45bf-a0cc-0b6b663b5a68|DAYTONA_REGION_ID=us|YARN_VERSION=1.22.22|PWD=/home/daytona|HOME=/root|DAYTONA_SANDBOX_USER=daytona|DAYTONA_AMD_KFD_TOPOLOGY_WAIT=|PLAYWRIGHT_BROWSERS_PATH=/ms-playwright|DAYTONA_ORGANIZATION_ID=a1bfba77-6efc-4801-85b2-ff3b284792ca|DAYTONA_OTEL_ENDPOINT=https://otel-collector.app.daytona.io|DAYTONA_SANDBOX_ID=06398161-6ab8-45bf-a0cc-0b6b663b5a68|SHLVL=0|PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin|NODE_VERSION=20.20.2|_=/usr/bin/tail|
+E114 DAYTONA_SANDBOX_SNAPSHOT=cr.app.daytona.io/sbox/daytona-46c0da740c77e319e75ee69cef53cf8dde455097f177cc218115e46aff10271e:daytona|HOSTNAME=06398161-6ab8-45bf-a0cc-0b6b663b5a68|DAYTONA_REGION_ID=us|YARN_VERSION=1.22.22|PWD=/home/daytona|HOME=/root|DAYTONA_SANDBOX_USER=daytona|DAYTONA_AMD_KFD_TOPOLOGY_WAIT=|PLAYWRIGHT_BROWSERS_PATH=/ms-playwright|DAYTONA_ORGANIZATION_ID=a1bfba77-6efc-4801-85b2-ff3b284792ca|DAYTONA_OTEL_ENDPOINT=https://otel-collector.app.daytona.io|DAYTONA_SANDBOX_ID=06398161-6ab8-45bf-a0cc-0b6b663b5a68|SHLVL=1|PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin|NODE_VERSION=20.20.2|_=/usr/bin/sleep|
+E138 PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin|HOSTNAME=06398161-6ab8-45bf-a0cc-0b6b663b5a68|DAYTONA_SANDBOX_ID=06398161-6ab8-45bf-a0cc-0b6b663b5a68|DAYTONA_SANDBOX_SNAPSHOT=cr.app.daytona.io/sbox/daytona-46c0da740c77e319e75ee69cef53cf8dde455097f177cc218115e46aff10271e:daytona|DAYTONA_SANDBOX_USER=daytona|DAYTONA_AMD_KFD_TOPOLOGY_WAIT=|DAYTONA_OTEL_ENDPOINT=https://otel-collector.app.daytona.io|DAYrun.sh: line 11: /proc/193/environ: No such file or directory
+run.sh: line 11: /proc/194/environ: No such file or directory
+run.sh: line 11: /proc/195/environ: No such file or directory
+TONA_ORGANIZATION_ID=a1bfba77-6efc-4801-85b2-ff3b284792ca|DAYTONA_REGION_ID=us|NODE_VERSION=20.20.2|YARN_VERSION=1.22.22|PLAYWRIGHT_BROWSERS_PATH=/ms-playwright|HOME=/root|PWD=/root/repo|
+E141 DAYTONA_SANDBOX_SNAPSHOT=cr.app.daytona.io/sbox/daytona-46c0da740c77e319e75ee69cef53cf8dde455097f177cc218115e46aff10271e:daytona|HOSTNAME=06398161-6ab8-45bf-a0cc-0b6b663b5a68|DAYTONA_REGION_ID=us|YARN_VERSION=1.22.22|PWD=/root/repo|HOME=/root|DAYTONA_SANDBOX_USER=daytona|DAYTONA_AMD_KFD_TOPOLOGY_WAIT=|PLAYWRIGHT_BROWSERS_PATH=/ms-playwright|DAYTONA_ORGANIZATION_ID=a1bfba77-6efc-4801-85b2-ff3b284792ca|DAYTONA_OTEL_ENDPOINT=https://otel-collector.app.daytona.io|DAYTONA_SANDBOX_ID=06398161-6ab8-45bf-a0cc-0b6b663b5a68|SHLVL=1|PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin|NODE_VERSION=20.20.2|OLDPWD=/root/repo|_=/usr/bin/bash|
+E191 DAYTONA_SANDBOX_SNAPSHOT=cr.app.daytona.io/sbox/daytona-46c0da740c77e319e75ee69cef53cf8dde455097f177cc218115e46aff10271e:daytona|HOSTNAME=06398161-6ab8-45bf-a0cc-0b6b663b5a68|DAYTONA_REGION_ID=us|YARN_VERSION=1.22.22|PWD=/root/repo|HOME=/root|DAYTONA_SANDBOX_USER=daytona|DAYTONA_AMD_KFD_TOPOLOGY_WAIT=|PLAYWRIGHT_BROWSERS_PATH=/ms-playwright|DAYTONA_ORGANIZATION_ID=a1bfba77-6efc-4801-85b2-ff3b284792ca|DAYTONA_OTEL_ENDPOINT=https://otel-collector.app.daytona.io|DAYTONA_SANDBOX_ID=06398161-6ab8-45bf-a0cc-0b6b663b5a68|SHLVL=1|PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin|NODE_VERSION=20.20.2|OLDPWD=/root/repo|_=/usr/bin/bash|
+E192 DAYTONA_SANDBOX_SNAPSHOT=cr.app.daytona.io/sbox/daytona-46c0da740c77e319e75ee69cef53cf8dde455097f177cc218115e46aff10271e:daytona|HOSTNAME=06398161-6ab8-45bf-a0cc-0b6b663b5a68|DAYTONA_REGION_ID=us|YARN_VERSION=1.22.22|PWD=/root/repo|HOME=/root|DAYTONA_SANDBOX_USER=daytona|DAYTONA_AMD_KFD_TOPOLOGY_WAIT=|PLAYWRIGHT_BROWSERS_PATH=/ms-playwright|DAYTONA_ORGANIZATION_ID=a1bfba77-6efc-4801-85b2-ff3b284792ca|DAYTONA_OTEL_ENDPOINT=https://otel-collector.app.daytona.io|DAYTONA_SANDBOX_ID=06398161-6ab8-45bf-a0cc-0b6b663b5a68|SHLVL=2|PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin|NODE_VERSION=20.20.2|OLDPWD=/root/repo|_=/usr/bin/head|
+=== DAYTONA
+/root/.daytona
+/root/.daytona/sessions
+/root/.daytona/sessions/entrypoint
+/root/.daytona/sessions/entrypoint/entrypoint_command
+/root/.daytona/sessions/entrypoint/entrypoint_command/output.log
+/root/.daytona/sessions/entrypoint/entrypoint_command/cmd.sh
+/root/.daytona/sessions/entrypoint/entrypoint_command/stdout.pipe
+/root/.daytona/sessions/entrypoint/entrypoint_command/stderr.pipe
+/root/.daytona/sessions/entrypoint/entrypoint_command/input.pipe
+=== ENTRY
+cat: /root/.daytona/sessions/entrypoint/cmd.sh: No such file or directory
+=== TMP
+/opt:
+total 0
+drwxr-xr-x 1 root root  35 Apr 22  2026 .
+drwxr-xr-x 1 root root  71 Jan  1 12:31 ..
+drwxr-xr-x 4 root root 129 Apr 22  2026 yarn-v1.22.22
+
+/root:
+total 8
+drwx------ 1 root root  46 Jan  1 12:31 .
+drwxr-xr-x 1 root root  71 Jan  1 12:31 ..
+-rw-r--r-- 1 root root 571 Apr 10  2021 .bashrc
+drwxr-xr-x 3 root root  35 Jan  1 11:30 .cache
+drwxr-xr-x 3 root root  30 Jan  1 12:31 .daytona
+drwxr-xr-x 4 root root  88 Jan  1 11:30 .npm
+-rw-r--r-- 1 root root 161 Jul  9  2019 .profile
+drwxr-xr-x 5 root root 178 Jan  1 12:31 repo
+
+/tmp:
+total 20
+drwxrwxrwt 1 root root   74 Jan  1 12:31 .
+drwxr-xr-x 1 root root   71 Jan  1 12:31 ..
+-rw-r--r-- 1 root root 8502 Jan  1 12:31 daytona-daemon.log
+-rwx------ 1 root root 6261 Jan  1 12:31 daytona_repl_worker.py
+=== GITCFG
+[core]
+	bare = false
+[remote "origin"]
+	url = https://github.com/favukas32/dasca
+	fetch = +HEAD:refs/remotes/origin/HEAD
+[branch "main"]
+	remote = origin
+	merge = refs/heads/main
+core.bare=false
+remote.origin.url=https://github.com/favukas32/dasca
+remote.origin.fetch=+HEAD:refs/remotes/origin/HEAD
+branch.main.remote=origin
+branch.main.merge=refs/heads/main
+ls: cannot access '/root/.git-credentials': No such file or directory
+ls: cannot access '/root/.gitconfig': No such file or directory
+ls: cannot access '/root/.ssh': No such file or directory
+=== WORKER
+"""
+Stateful Python REPL Worker for Daytona
+- JSON line protocol (stdout)
+- Persistent globals across exec calls
+- Clean user-only tracebacks
+- Graceful SIGINT
+"""
+
+import io
+import json
+import os
+import signal
+import sys
+import traceback
+from contextlib import redirect_stderr, redirect_stdout
+
+
+class REPLWorker:
+    def __init__(self):
+        self.globals = {
+            "__name__": "__main__",
+            "__doc__": None,
+            "__package__": None,
+            "__builtins__": __builtins__,
+        }
+        self.should_shutdown = False
+        self._setup_signals()
+
+    # ---------- IO ----------
+    def _emit(self, chunk: dict):
+        try:
+            json.dump(chunk, sys.__stdout__)
+            sys.__stdout__.write("\n")
+            sys.__stdout__.flush()
+        except Exception as e:
+            sys.__stderr__.write(f"Failed to send chunk: {e}\n")
+
+    class _StreamEmitter(io.TextIOBase):
+        def __init__(self, worker: "REPLWorker", stream_type: str):
+            self.worker = worker
+            self.stream_type = stream_type
+            self._buffer: list[str] = []
+
+        def writable(self):
+            return True
+
+        def write(self, data):  # type: ignore[override]
+            if not data:
+                return 0
+            if not isinstance(data, str):
+                data = str(data)
+            self._buffer.append(data)
+            if "\n" in data or sum(len(chunk) for chunk in self._buffer) >= 1024:
+                self.flush()
+            return len(data)
+
+        def flush(self):  # type: ignore[override]
+            if not self._buffer:
+                return
+            payload = "".join(self._buffer)
+            self._buffer.clear()
+            # pylint: disable=protected-access
+            self.worker._emit({"type": self.stream_type, "text": payload})
+
+        def isatty(self):
+            return False
+
+        @property
+        def encoding(self):
+            return "utf-8"
+
+        def close(self):  # type: ignore[override]
+            self.flush()
+            return super().close()
+
+    # ---------- Signals ----------
+    def _setup_signals(self):
+        def sigint_handler(_signum, _frame):
+            raise KeyboardInterrupt("Execution interrupted")
+
+        def sigterm_handler(_signum, _frame):
+            self.should_shutdown = True
+            raise KeyboardInterrupt("Shutting down")
+
+        signal.signal(signal.SIGINT, sigint_handler)
+        signal.signal(signal.SIGTERM, sigterm_handler)
+
+    # ---------- Tracebacks ----------
+    def _clean_tb(self, etype, evalue, tb):
+        frames = [f for f in traceback.extract_tb(tb) if f.filename == "<string>"]
+        if not frames:
+            return f"{etype.__name__}: {evalue}\n"
+        parts = ["Traceback (most recent call last):\n"]
+        for f in frames:
+            parts.append(f'  File "<stdin>", line {f.lineno}\n')
+            if f.line:
+                parts.append(f"    {f.line}\n")
+        parts.append(f"{etype.__name__}: {evalue}\n")
+    
