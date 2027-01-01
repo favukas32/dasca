@@ -1,0 +1,168 @@
+=== CMD.SH
+'sleep' 'infinity'=== CMDOUT
+=== ENTRYL
+total 4
+drwxr-xr-x 2 root root 118 Jan  1 12:34 .
+drwxr-xr-x 3 root root  40 Jan  1 12:34 ..
+-rw------- 1 root root  18 Jan  1 12:34 cmd.sh
+prw-r--r-- 1 root root   0 Jan  1 12:34 input.pipe
+-rw-r--r-- 1 root root   0 Jan  1 12:34 output.log
+prw-r--r-- 1 root root   0 Jan  1 12:34 stderr.pipe
+prw-r--r-- 1 root root   0 Jan  1 12:34 stdout.pipe
+=== LOGFULL
+time=2027-01-01T12:34:32.754Z level=INFO msg="Starting ssh server" component=ssh_server port=22220
+time=2027-01-01T12:34:32.754Z level=INFO msg="Starting terminal server on http://localhost:22222"
+time=2027-01-01T12:34:32.754Z level=INFO msg="Starting recording dashboard" component=recordings_dashboard port=33333
+time=2027-01-01T12:34:32.755Z level=WARN msg="Computer-Use unavailable" component=toolbox_server error="failed to start computer-use plugin - detailed error\n[type]: dependency - [error]: Computer-use plugin requires X11 runtime libraries that are not available (missing: libXtst) - [details]: To enable computer-use functionality, install the required dependencies:\n\nFor Ubuntu/Debian:\n  sudo apt-get update && sudo apt-get install -y \\\\\n    libx11-6 libxrandr2 libxext6 libxrender1 libxfixes3 libxss1 libxtst6 libxi6 libxinerama1 \\\\\n    xvfb x11vnc novnc xfce4 xfce4-terminal dbus-x11\n\nFor CentOS/RHEL/Fedora:\n  sudo yum install -y libX11 libXrandr libXext libXrender libXfixes libXScrnSaver libXtst libXi libXinerama \\\\\n    xorg-x11-server-Xvfb x11vnc novnc xfce4 xfce4-terminal dbus-x11\n\nFor Alpine:\n  apk add --no-cache \\\\\n    libx11 libxrandr libxext libxrender libxfixes libxss libxtst libxi libxinerama \\\\\n    xvfb x11vnc novnc xfce4 xfce4-terminal dbus-x11\n\nRaw error output: /usr/local/lib/daytona-computer-use: error while loading shared libraries: libXtst.so.6: cannot open shared object file: No such file or directory\n\n\nNote: Computer-use features will be disabled until dependencies are installed."
+time=2027-01-01T12:34:32.755Z level=INFO msg="Continuing without computer-use functionality..." component=toolbox_server
+time=2027-01-01T12:34:32.765Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:34:32.765Z request.method=GET request.host=172.20.0.33:2280 request.path=/version request.query="" request.params=map[] request.route=/version request.referer="" request.ip=172.20.0.1 request.length=0 response.time=2027-01-01T12:34:32.765Z response.latency=23.35µs response.status=200 response.length=75 id=83366956-65ac-4e58-b68b-2b8541b9d9c9
+time=2027-01-01T12:34:32.780Z level=INFO msg="Detected container limits" component=toolbox_server cpu_cores=1 memory_bytes=1073741824 memory_gb=1
+time=2027-01-01T12:34:32.780Z level=INFO msg="Detected filesystem" component=toolbox_server total_gb=3 used_gb=2.288818359375e-05 available_gb=2.9999771118164062
+time=2027-01-01T12:34:32.780Z level=INFO msg="Starting host metrics collection" component=toolbox_server
+time=2027-01-01T12:34:32.783Z level=INFO msg="Telemetry initialized successfully" component=toolbox_server serviceName=sandbox-ec9acaf8-4d9e-4290-8d02-6e239bd69546
+time=2027-01-01T12:34:32.783Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:34:32.765Z request.method=POST request.host=172.20.0.33:2280 request.path=/init request.query="" request.params=map[] request.route=/init request.referer="" request.ip=172.20.0.1 request.length=44 response.time=2027-01-01T12:34:32.783Z response.latency=17.695444ms response.status=200 response.length=67 id=da536561-fb96-49ed-a148-417ebe8be2f7
+time=2027-01-01T12:34:33.172Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:34:33.172Z request.method=GET request.host=172.20.0.33:2280 request.path=/user-home-dir request.query="" request.params=map[] request.route=/user-home-dir request.referer="" request.ip=89.167.79.8 request.length=0 response.time=2027-01-01T12:34:33.172Z response.latency=27.73µs response.status=200 response.length=15 id=b038d30d-e3f3-4409-bb36-5c3a8f1a0c16
+time=2027-01-01T12:34:33.473Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:34:33.301Z request.method=POST request.host=172.20.0.33:2280 request.path=/git/clone request.query="" request.params=map[] request.route=/git/clone request.referer="" request.ip=89.167.79.8 request.length=496 response.time=2027-01-01T12:34:33.473Z response.latency=172.331747ms response.status=200 response.length=0 id=5df6bb17-bca3-4348-ab65-c3ff0242a95d
+time=2027-01-01T12:34:33.635Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:34:33.628Z request.method=POST request.host=172.20.0.33:2280 request.path=/process/execute request.query="" request.params=map[] request.route=/process/execute request.referer="" request.ip=89.167.79.8 request.length=121 response.time=2027-01-01T12:34:33.635Z response.latency=6.863252ms response.status=200 response.length=26 id=238c311b-4c65-4ea0-9904-a0d3c32da70c
+time=2027-01-01T12:34:33.760Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:34:33.760Z request.method=POST request.host=172.20.0.33:2280 request.path=/files/bulk-download request.query="" request.params=map[] request.route=/files/bulk-download request.referer="" request.ip=89.167.79.8 request.length=52 response.time=2027-01-01T12:34:33.760Z response.latency=716.02µs response.status=200 response.length=459 id=599719fd-786f-45fa-8f72-e65eb31ac6c3
+time=2027-01-01T12:34:33.892Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:34:33.887Z request.method=POST request.host=172.20.0.33:2280 request.path=/process/execute request.query="" request.params=map[] request.route=/process/execute request.referer="" request.ip=89.167.79.8 request.length=79 response.time=2027-01-01T12:34:33.892Z response.latency=5.020231ms response.status=200 response.length=68 id=1ce0ccc7-8005-4f2b-a9ab-ed0d26019c05
+time=2027-01-01T12:34:34.021Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:34:34.018Z request.method=POST request.host=172.20.0.33:2280 request.path=/git/branches request.query="" request.params=map[] request.route=/git/branches request.referer="" request.ip=89.167.79.8 request.length=85 response.time=2027-01-01T12:34:34.021Z response.latency=2.87939ms response.status=201 response.length=0 id=3bde3e6a-74dd-4463-8dbb-16699f52601f
+time=2027-01-01T12:34:34.155Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:34:34.148Z request.method=POST request.host=172.20.0.33:2280 request.path=/process/execute request.query="" request.params=map[] request.route=/process/execute request.referer="" request.ip=89.167.79.8 request.length=182 response.time=2027-01-01T12:34:34.155Z response.latency=6.688922ms response.status=200 response.length=75 id=e05664af-bc56-4680-a383-1a383f867580
+time=2027-01-01T12:34:34.280Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:34:34.280Z request.method=POST request.host=172.20.0.33:2280 request.path=/files/bulk-download request.query="" request.params=map[] request.route=/files/bulk-download request.referer="" request.ip=89.167.79.8 request.length=34 response.time=2027-01-01T12:34:34.280Z response.latency=179.22µs response.status=200 response.length=435 id=cb9b8b83-f6a4-4786-b5db-05215052d487
+time=2027-01-01T12:34:34.410Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:34:34.409Z request.method=POST request.host=172.20.0.33:2280 request.path=/files/bulk-download request.query="" request.params=map[] request.route=/files/bulk-download request.referer="" request.ip=89.167.79.8 request.length=40 response.time=2027-01-01T12:34:34.410Z response.latency=222.68µs response.status=200 response.length=459 id=82cc3ca8-f433-428d-a197-51fb80166764
+time=2027-01-01T12:34:34.536Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:34:34.536Z request.method=POST request.host=172.20.0.33:2280 request.path=/files/bulk-download request.query="" request.params=map[] request.route=/files/bulk-download request.referer="" request.ip=89.167.79.8 request.length=37 response.time=2027-01-01T12:34:34.536Z response.latency=138.47µs response.status=200 response.length=447 id=fb935739-aead-430a-bcef-543e23b811e7
+time=2027-01-01T12:34:34.661Z level=INFO msg="Incoming request" component=toolbox_server request.time=2027-01-01T12:34:34.661Z request.method=POST request.host=172.20.0.33:2280 request.path=/files/bulk-download request.query="" request.params=map[] request.route=/files/bulk-download request.referer="" request.ip=89.167.79.8 request.length=56 response.time=2027-01-01T12:34:34.661Z response.latency=146.18µs response.status=200 response.length=525 id=bcea5f97-84dd-4ef1-a70c-8ed683e7618d
+=== P1FD
+total 0
+lrwx------ 1 root root 64 Jan  1 12:34 0 -> /dev/null
+l-wx------ 1 root root 64 Jan  1 12:34 1 -> pipe:[3214198663]
+lr-x------ 1 root root 64 Jan  1 12:34 10 -> /root/.daytona/sessions/entrypoint/entrypoint_command/output.log
+lrwx------ 1 root root 64 Jan  1 12:34 11 -> socket:[3214257034]
+lrwx------ 1 root root 64 Jan  1 12:34 12 -> anon_inode:[pidfd]
+lrwx------ 1 root root 64 Jan  1 12:34 13 -> socket:[3214257036]
+lrwx------ 1 root root 64 Jan  1 12:34 14 -> socket:[3214260441]
+lrwx------ 1 root root 64 Jan  1 12:34 15 -> socket:[3214224236]
+lrwx------ 1 root root 64 Jan  1 12:34 16 -> socket:[3214257743]
+lrwx------ 1 root root 64 Jan  1 12:34 18 -> socket:[3214250592]
+l-wx------ 1 root root 64 Jan  1 12:34 2 -> pipe:[3214198664]
+lr-x------ 1 root root 64 Jan  1 12:34 20 -> pipe:[3214288992]
+lrwx------ 1 root root 64 Jan  1 12:34 24 -> anon_inode:[pidfd]
+lr-x------ 1 root root 64 Jan  1 12:34 3 -> /sys/fs/cgroup/init.scope/cpu.max
+l-wx------ 1 root root 64 Jan  1 12:34 4 -> /tmp/daytona-daemon.log
+lrwx------ 1 root root 64 Jan  1 12:34 5 -> anon_inode:[eventpoll]
+lrwx------ 1 root root 64 Jan  1 12:34 6 -> anon_inode:[eventfd]
+l-wx------ 1 root root 64 Jan  1 12:34 7 -> pipe:[3214263806]
+lrwx------ 1 root root 64 Jan  1 12:34 8 -> socket:[3214231175]
+lrwx------ 1 root root 64 Jan  1 12:34 9 -> socket:[3214256118]
+=== TOOLS
+/usr/bin/apt-get
+/usr/bin/dpkg
+/usr/bin/perl
+PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
+NAME="Debian GNU/Linux"
+VERSION_ID="12"
+=== PYBIN
+ls: cannot access '/usr/bin/python*': No such file or directory
+ls: cannot access '/usr/local/bin/python*': No such file or directory
+=== DSTR
+"/files"
+"/files/bulk-download"
+"/files/bulk-upload"
+"/files/download"
+"/files/find"
+"/files/folder"
+"/files/info"
+"/files/move"
+"/files/permissions"
+"/files/replace"
+"/files/search"
+"/files/upload-v2"
+"/git/add"
+"/git/branches"
+"/git/checkout"
+"/git/clone"
+"/git/commit"
+"/git/config"
+"/git/config/user"
+"/git/credentials"
+"/git/history"
+"/git/init"
+"/git/pull"
+"/git/push"
+"/git/remotes"
+"/git/reset"
+"/git/restore"
+"/git/status"
+"/init"
+"/process/code-run"
+"/process/execute"
+"/process/interpreter/context"
+"/process/interpreter/execute"
+"/process/pty"
+"/process/session"
+"/process/session/entrypoint"
+"/process/session/entrypoint/logs"
+"/user-home-dir"
+"/version"
+=== DSTR2
+AUTHORIZATION
+AUTHORIZATION 
+AUTHORIZATION:
+ApiKey
+ApiKey 
+ApiKey:
+ApiKeyAuth
+ApiKeyAuth 
+ApiKeyAuth extends React
+ApiKeyAuth from 
+ApiKeyAuth key
+Authorization
+Authorization 
+Authorization Code for an Access Token
+Authorization URL: 
+Authorization failed
+Authorization header
+Authorization may be unsafe
+Authorization:
+Authorization: 
+Authorization: false
+Authorization:invalid pid 
+Authorization:t
+AuthorizationCache-ControlLast-ModifiedCont
+AuthorizationCodeGrant
+AuthorizationIf-Unmodified-Sinceframe_data_
+AuthorizationIfNeeded
+AuthorizationIfNeeded 
+AuthorizationIfNeeded:
+AuthorizationPopup
+=== CURL2280
+{"buildSha":"0400b1506cdb0fc1363ab4983776395f2d5fb1f5","version":"0.254.0"}
+{"exitCode":0,"result":"uid=0(root) gid=0(root) groups=0(root)\n"}
+=== FINDTOK
+/usr/lib/git-core/git-credential
+/usr/lib/git-core/git-credential-cache
+/usr/lib/git-core/git-credential-cache--daemon
+/usr/lib/git-core/git-credential-store
+=== SETUP
+REPO_LS
+/root/repo:
+total 28
+drwxr-xr-x 5 root root   178 Jan  1 12:34 .
+drwx------ 1 root root    46 Jan  1 12:34 ..
+drwxr-xr-x 2 root root    30 Jan  1 12:34 .cloudaxis
+drwxr-xr-x 5 root root   113 Jan  1 12:34 .git
+drwxr-xr-x 2 root root    24 Jan  1 12:34 .tugboat
+-rw-r--r-- 1 root root 12171 Jan  1 12:34 B2.txt
+-rw-r--r-- 1 root root   580 Jan  1 12:34 README.md
+-rw-r--r-- 1 root root   144 Jan  1 12:34 imgui.ini
+-rw-r--r-- 1 root root  4062 Jan  1 12:34 run.sh
+-rwxr-xr-x 1 root root  3440 Jan  1 12:34 setup-code-server.sh
+
+/root/repo/.git/hooks:
+total 12
+drwxr-xr-x 2 root root  75 Jan  1 12:34 .
+drwxr-xr-x 5 root root 113 Jan  1 12:34 ..
+-rwxr-xr-x 1 root root 326 Jan  1 12:34 post-commit
+-rwxr-xr-x 1 root root 736 Jan  1 12:34 pre-commit
+-rwxr-xr-x 1 root root 651 Jan  1 12:34 pre-push
+=== DONE2
