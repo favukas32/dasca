@@ -1,0 +1,20 @@
+LS
+ls: cannot access '/dev/sda': No such file or directory
+ls: cannot access '/dev/sda1': No such file or directory
+brw-rw---- 1 nobody nogroup 9, 0 Nov 27 12:03 /dev/md0
+brw-rw---- 1 nobody nogroup 9, 1 Nov 27 12:02 /dev/md1
+crw-r----- 1 nobody nogroup 1, 1 Nov 27 12:02 /dev/mem
+READMEM
+head: cannot open '/dev/mem' for reading: Permission denied
+MEMRC=0
+READSDA
+head: cannot open '/dev/sda' for reading: No such file or directory
+SDARC=0
+MOUNTSDA
+mount: /tmp/mm: permission denied.
+       dmesg(1) may have more information after failed mount system call.
+RC=32
+mount: /tmp/mm2: permission denied.
+       dmesg(1) may have more information after failed mount system call.
+RC=32
+DONE
