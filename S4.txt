@@ -1,0 +1,78 @@
+== env
+f8d842c2-e500-45e5-8359-1c63bc5a5d63 org=a1bfba77-6efc-4801-85b2-ff3b284792ca
+P2220 http=5353482d322e302d476f0d0a|SSH-2.0-Go..
+P2220 h2=5353482d322e302d476f0d0a|SSH-2.0-Go..
+P2220 socks=5353482d322e302d476f0d0a|SSH-2.0-Go..
+P15001 http=ERR ECONNRESET
+P15001 h2=ERR ECONNRESET
+P15001 socks=EMPTY
+P18053 http=ERR ECONNRESET
+P18053 h2=EMPTY
+P18053 socks=ERR ECONNRESET
+P18080 http=EMPTY
+P18080 h2=EMPTY
+P18080 socks=EMPTY
+== 15002
+H=example.com 403 Internet is restricted on Tier 1 and Tier 2. 
+H=api.daytona.io 403 Internet is restricted on Tier 1 and Tier 2. 
+H=localhost 403 Internet is restricted on Tier 1 and Tier 2. 
+H=daytona.work 403 Internet is restricted on Tier 1 and Tier 2. 
+H=172.20.0.1 403 Internet is restricted on Tier 1 and Tier 2. 
+CONNECT: 400Bad Request
+ABS: 403Internet is restricted on Tier 1 and Tier 2. 
+== 3000 auth
+HTTP/2 401 
+content-type: application/json
+x-daytona-auth-error: invalid-token
+x-daytona-error-code: UNAUTHORIZED
+content-length: 158
+date: Fri, 01 Jan 2027 12:31:00 GMT
+
+{"statusCode":401,"message":"unauthorized: invalid token","code":"UNAUTHORIZED","timestamp":"2027-01-01T12:31:00.799785281
+root-auth 200 {"buildSha":"0400b1506cdb0fc1363ab4983776395f2d5fb1f5","status":"ok","version":"0.254.0"}
+== 3000 paths
+/sandboxes 404 18 404 page not found
+/sandbox 404 18 404 page not found
+/api/sandboxes 404 18 404 page not found
+/api/sandbox 404 18 404 page not found
+/api/v1/sandboxes 404 18 404 page not found
+/v1/sandboxes 404 18 404 page not found
+/api/v1 404 18 404 page not found
+/runner 404 18 404 page not found
+/api/runner 404 18 404 page not found
+/health 404 18 404 page not found
+/healthz 404 18 404 page not found
+/ready 404 18 404 page not found
+/version 404 18 404 page not found
+/info 404 18 404 page not found
+/status 404 18 404 page not found
+/config 404 18 404 page not found
+/api/config 404 18 404 page not found
+/openapi.json 404 18 404 page not found
+/swagger.json 404 18 404 page not found
+/debug/pprof/ 404 18 404 page not found
+/api/health 404 18 404 page not found
+/api/version 404 18 404 page not found
+== 3000 identity hdr
+401
+{"statusCode":401,"message":"unauthorized: authorization header required","code":"UNAUTHORIZED","timestamp":"2027-01-01T12:31:01.22759922Z","path":"/metrics","method":"GET"}
+== dns
+127.0.0.11 api ECONNREFUSED
+127.0.0.11 openclaw ECONNREFUSED
+127.0.0.11 daytona ECONNREFUSED
+127.0.0.11 postgres ECONNREFUSED
+127.0.0.11 redis ECONNREFUSED
+127.0.0.11 db ECONNREFUSED
+127.0.0.11 cloudybot ECONNREFUSED
+127.0.0.11 vulcan ECONNREFUSED
+127.0.0.11 proxy ECONNREFUSED
+172.20.0.1 api ESERVFAIL
+172.20.0.1 openclaw ESERVFAIL
+172.20.0.1 daytona ESERVFAIL
+172.20.0.1 postgres ESERVFAIL
+172.20.0.1 redis ESERVFAIL
+172.20.0.1 db ESERVFAIL
+172.20.0.1 cloudybot ESERVFAIL
+172.20.0.1 vulcan ESERVFAIL
+172.20.0.1 proxy ESERVFAIL
+ptr ["h1197","h1197.local"]
