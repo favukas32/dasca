@@ -1,0 +1,89 @@
+=== 2220 HTTP
+
+=== 2220 HTTPS
+
+-- cert 2220
+Could not read certificate from <stdin>
+409772C1B77B0000:error:1608010C:STORE routines:ossl_store_handle_load_result:unsupported:../crypto/store/store_result.c:149:
+Unable to load certificate
+=== 15001 HTTP
+
+=== 15001 HTTPS
+
+-- cert 15001
+Could not read certificate from <stdin>
+40E73A99BE7E0000:error:1608010C:STORE routines:ossl_store_handle_load_result:unsupported:../crypto/store/store_result.c:149:
+Unable to load certificate
+=== 15002 HTTP
+HTTP/1.1 403 Forbidden
+content-length: 45
+content-type: text/plain
+date: Fri, 01 Jan 2027 12:24:11 GMT
+server: envoy
+
+Internet is restricted on Tier 1 and Tier 2.
+
+=== 15002 HTTPS
+
+-- cert 15002
+Could not read certificate from <stdin>
+40777F5D74760000:error:1608010C:STORE routines:ossl_store_handle_load_result:unsupported:../crypto/store/store_result.c:149:
+Unable to load certificate
+=== 18053 HTTP
+
+=== 18053 HTTPS
+
+-- cert 18053
+Could not read certificate from <stdin>
+40B7F4F36F720000:error:1608010C:STORE routines:ossl_store_handle_load_result:unsupported:../crypto/store/store_result.c:149:
+Unable to load certificate
+=== 18080 HTTP
+
+=== 18080 HTTPS
+
+-- cert 18080
+Could not read certificate from <stdin>
+40373F82EB7C0000:error:1608010C:STORE routines:ossl_store_handle_load_result:unsupported:../crypto/store/store_result.c:149:
+Unable to load certificate
+=== SNI
+HTTP/2 200 
+content-type: application/json; charset=utf-8
+content-length: 89
+date: Fri, 01 Jan 2027 12:24:11 GMT
+
+{"buildSha":"0400b1506cdb0fc1363ab4983776395f2d5fb1f5","status":"ok","version":"0.254.0"}
+HTTP/2 200 
+content-type: application/json; charset=utf-8
+content-length: 89
+date: Fri, 01 Jan 2027 12:24:11 GMT
+
+{"buildSha":"0400b1506cdb0fc1363ab4983776395f2d5fb1f5","status":"ok","version":"0.254.0"}
+=== API3000
+/api/health 404 18 404 page not found
+/api/sandbox 404 18 404 page not found
+/api/sandboxes 404 18 404 page not found
+/api/workspaces 404 18 404 page not found
+/api/regions 404 18 404 page not found
+/api/snapshots 404 18 404 page not found
+/api/templates 404 18 404 page not found
+/api/providers 404 18 404 page not found
+/api/runners 404 18 404 page not found
+/api/runner 404 18 404 page not found
+/api/users 404 18 404 page not found
+/api/organizations 404 18 404 page not found
+/api/api-keys 404 18 404 page not found
+/api/webhooks 404 18 404 page not found
+/api/config 404 18 404 page not found
+/api/version 404 18 404 page not found
+/api/docs 404 18 404 page not found
+/api/swagger 404 18 404 page not found
+/api/openapi.json 404 18 404 page not found
+/api/audit 404 18 404 page not found
+/api/auth 404 18 404 page not found
+/api/volumes 404 18 404 page not found
+/api/usage 404 18 404 page not found
+/api/billing 404 18 404 page not found
+/api/object-storage 404 18 404 page not found
+/swagger 404 18 404 page not found
+/api/v1 404 18 404 page not found
+/healthz 404 18 404 page not found
