@@ -1,0 +1,51 @@
+== GETENT
+2607:f8b0:4006:816::200e google.com
+45.63.94.214    paste.rs
+98.80.39.123    daytona.work
+108.138.128.45  daytona.io api.daytona.io
+108.138.128.80  daytona.io api.daytona.io
+108.138.128.65  daytona.io api.daytona.io
+108.138.128.34  daytona.io api.daytona.io
+108.138.128.50  app.daytona.io
+108.138.128.2   app.daytona.io
+108.138.128.69  app.daytona.io
+108.138.128.125 app.daytona.io
+rc=0
+
+== lookup google.com 142.251.40.238 4
+== resolve4 google.com 142.251.40.238
+== RAW flag01 google len=12 id=1234 flags=8081 rcode=1 qd=0 an=0 hex=123480810000000000000000
+== RAW flag00 google len=12 id=1234 flags=8081 rcode=1 qd=0 an=0 hex=123480810000000000000000
+== RAW flag01 daytona.work len=12 id=1234 flags=8081 rcode=1 qd=0 an=0 hex=123480810000000000000000
+== RAW flag01 paste.rs len=12 id=1234 flags=8081 rcode=1 qd=0 an=0 hex=123480810000000000000000
+== RAW PTR 1.0.20.172 len=12 id=1234 flags=8081 rcode=1 qd=0 an=0 hex=123480810000000000000000
+== SNI15001 OK: app.daytona.io(*.app.daytona.io san=DNS:*.app.daytona.io, DNS:app.daytona.io)
+== SNI18053 OK: 
+== SNI18080 OK: 
+== A15001 / :: HTTP/1.1 200 OK. | Content-Type: text/html. | Content-Length: 819. | Connection: close. | Accept-Ranges: bytes. | Date: Thu, 31 Dec 2026 14:31:10 GMT. | Server: AmazonS3. | Last-Modified: Thu, 31 Dec 2026 14:23:23 GMT. | ETag: "0480b54fbc12f385a59652a41da32cab". | x-amz-server-side-encryption: AES256. | X-Cache: Hit from cloudfront. | Via: 1.1 3155a44b32f22cf1d72a9a7b7439a6e2.cloudfront.net (CloudFront). | X-Amz-Cf-Pop: JFK50-P4. | X-Amz-Cf-Id: aITP4_7lFpYYwnUqG6uoZf5OA-4q9E_79lgs7jfyOkenjqTKCY4NsQ==. | Age: 80270. | X-Frame
+== A15001 /health :: HTTP/1.1 200 OK. | Content-Type: text/html. | Content-Length: 819. | Connection: close. | Accept-Ranges: bytes. | Date: Thu, 31 Dec 2026 14:31:10 GMT. | Server: AmazonS3. | Last-Modified: Thu, 31 Dec 2026 14:23:23 GMT. | ETag: "0480b54fbc12f385a59652a41da32cab". | x-amz-server-side-encryption: AES256. | X-Cache: Hit from cloudfront. | Via: 1.1 8ee187646f657ced7afa83005e9249cc.cloudfront.net (CloudFront). | X-Amz-Cf-Pop: JFK50-P4. | X-Amz-Cf-Id: 8or1J9yb_VrkNrjILzBZ7_udiDZmxCoc3-P97da_fvbScMzEmUqNmQ==. | Age: 80270. | X-Frame
+== A15001 /healthz :: HTTP/1.1 200 OK. | Content-Type: text/html. | Content-Length: 819. | Connection: close. | Accept-Ranges: bytes. | Date: Thu, 31 Dec 2026 14:31:10 GMT. | Server: AmazonS3. | Last-Modified: Thu, 31 Dec 2026 14:23:23 GMT. | ETag: "0480b54fbc12f385a59652a41da32cab". | x-amz-server-side-encryption: AES256. | X-Cache: Hit from cloudfront. | Via: 1.1 f7c13eeb01f01c4623bb4e70dbaa731a.cloudfront.net (CloudFront). | X-Amz-Cf-Pop: JFK50-P4. | X-Amz-Cf-Id: 2KJMA1IBBPNWxgGjiPcif7H_8doI4QEmNv_jBzQNzPamf3k79_Avbw==. | Age: 80270. | X-Frame
+== A15001 /api :: HTTP/1.1 200 OK. | Content-Type: text/html; charset=utf-8. | Content-Length: 3120. | Connection: close. | Date: Fri, 01 Jan 2027 12:49:00 GMT. | ETag: W/"c30-YeptigtmgAeh4L3+3tPWOkwg8WU". | X-Powered-By: Express. | Vary: Origin. | X-Cache: Miss from cloudfront. | Via: 1.1 bd83fc15ab125846f839dd3c1ad21462.cloudfront.net (CloudFront). | X-Amz-Cf-Pop: JFK50-P4. | X-Amz-Cf-Id: IYKYkcfo1TdwB8aE1pfteNWVwOfINin0Rxfi70DJyGlxBgsuBEkHAg==. | X-Frame-Options: DENY. | Referrer-Policy: strict-origin-when-cross-origin. | Content-Securit
+== A15001 /api/v1 :: HTTP/1.1 404 Not Found. | Content-Type: application/json; charset=utf-8. | Content-Length: 125. | Connection: close. | Date: Fri, 01 Jan 2027 12:49:00 GMT. | ETag: W/"7d-8VDKQ0FN1L0X7w17lElR3lzkods". | X-Powered-By: Express. | Vary: Origin. | X-Daytona-Api-Version: v0.248.0. | X-Cache: Error from cloudfront. | Via: 1.1 205b9099637a29b949f9be6dceccecec.cloudfront.net (CloudFront). | X-Amz-Cf-Pop: JFK50-P4. | X-Amz-Cf-Id: cBDIGjURg3Ajb_sVJovwyGS3QSxZO89sGbfBPwIoAD5mGn-wwFWWdw==. | X-Frame-Options: DENY. | Referrer-Policy: st
+== A15001 /api/health :: HTTP/1.1 200 OK. | Content-Type: application/json; charset=utf-8. | Content-Length: 15. | Connection: close. | Date: Fri, 01 Jan 2027 12:49:00 GMT. | ETag: W/"f-VaSQ4oDUiZblZNAEkkN+sX+q3Sg". | X-Powered-By: Express. | Vary: Origin. | X-Daytona-Api-Version: v0.248.0. | X-RateLimit-Limit-anonymous: 300. | X-RateLimit-Remaining-anonymous: 299. | X-RateLimit-Reset-anonymous: 60. | X-Cache: Miss from cloudfront. | Via: 1.1 74e6dd86eff86d5443ebe1a2ced7df88.cloudfront.net (CloudFront). | X-Amz-Cf-Pop: JFK50-P4. | X-Amz-Cf-Id: GXW0L
+== A15001 /v1/models :: HTTP/1.1 200 OK. | Content-Type: text/html. | Content-Length: 819. | Connection: close. | Accept-Ranges: bytes. | Date: Thu, 31 Dec 2026 14:31:10 GMT. | Server: AmazonS3. | Last-Modified: Thu, 31 Dec 2026 14:23:23 GMT. | ETag: "0480b54fbc12f385a59652a41da32cab". | x-amz-server-side-encryption: AES256. | X-Cache: Hit from cloudfront. | Via: 1.1 609b92127df3778f333c9eba7213368e.cloudfront.net (CloudFront). | X-Amz-Cf-Pop: JFK50-P4. | X-Amz-Cf-Id: 55Rf3d76k50EcllCYO0WJEbA7_BsV1DZNLnoFt5XFdtQQ4QXsNd6aw==. | Age: 80270. | X-Frame
+== A15001 /login :: HTTP/1.1 200 OK. | Content-Type: text/html. | Content-Length: 819. | Connection: close. | Accept-Ranges: bytes. | Date: Thu, 31 Dec 2026 14:31:10 GMT. | Server: AmazonS3. | Last-Modified: Thu, 31 Dec 2026 14:23:23 GMT. | ETag: "0480b54fbc12f385a59652a41da32cab". | x-amz-server-side-encryption: AES256. | X-Cache: Hit from cloudfront. | Via: 1.1 a5f1848a5a38100d334f5844f0df9eac.cloudfront.net (CloudFront). | X-Amz-Cf-Pop: JFK50-P4. | X-Amz-Cf-Id: W826AohfYouJHsHebwxwWLlgK4R1un6Zda_jpA2-XOgl7h-zxpKYYQ==. | Age: 80270. | X-Frame
+== A15001 /api/auth/me :: HTTP/1.1 404 Not Found. | Content-Type: application/json; charset=utf-8. | Content-Length: 74. | Connection: close. | Date: Fri, 01 Jan 2027 12:49:00 GMT. | ETag: W/"4a-ABJLA4wSEH4kkW0mTV8u6X4hRgM". | X-Powered-By: Express. | Vary: Origin. | X-Cache: Error from cloudfront. | Via: 1.1 25c8a58d4773aeef98fa0f0f950689bc.cloudfront.net (CloudFront). | X-Amz-Cf-Pop: JFK50-P4. | X-Amz-Cf-Id: Ey5ha154q9knvYDzSU6Y76Z-a9Q1cgAdF21f-xZCveSpdS1_1XDG-w==. | X-Frame-Options: DENY. | Referrer-Policy: strict-origin-when-cross-origin. | Con
+== A15001 /api/v1/auth/me :: HTTP/1.1 404 Not Found. | Content-Type: application/json; charset=utf-8. | Content-Length: 141. | Connection: close. | Date: Fri, 01 Jan 2027 12:49:00 GMT. | ETag: W/"8d-mkiT9MqNl4NXXO6P9weFaUYesmc". | X-Powered-By: Express. | Vary: Origin. | X-Daytona-Api-Version: v0.248.0. | X-Cache: Error from cloudfront. | Via: 1.1 bd83fc15ab125846f839dd3c1ad21462.cloudfront.net (CloudFront). | X-Amz-Cf-Pop: JFK50-P4. | X-Amz-Cf-Id: tAvIXz5ToVPqfD4_FQ6zy5wDVu7nge1hhrJo8Gab7W4VIbCEMFyt3g==. | X-Frame-Options: DENY. | Referrer-Policy: st
+== A15001 /metrics :: HTTP/1.1 200 OK. | Content-Type: text/html. | Content-Length: 819. | Connection: close. | Accept-Ranges: bytes. | Date: Thu, 31 Dec 2026 14:31:10 GMT. | Server: AmazonS3. | Last-Modified: Thu, 31 Dec 2026 14:23:23 GMT. | ETag: "0480b54fbc12f385a59652a41da32cab". | x-amz-server-side-encryption: AES256. | X-Cache: Hit from cloudfront. | Via: 1.1 2041b05ebafba84de0e785871a4269bc.cloudfront.net (CloudFront). | X-Amz-Cf-Pop: JFK50-P4. | X-Amz-Cf-Id: IR3TGB1_iS9UwvKwV0tqTas4jFXbtmajQejzoxxrR2KBfrgKdo4GFg==. | Age: 80270. | X-Frame
+== A15001 /version :: HTTP/1.1 200 OK. | Content-Type: text/html. | Content-Length: 819. | Connection: close. | Accept-Ranges: bytes. | Date: Thu, 31 Dec 2026 14:31:10 GMT. | Server: AmazonS3. | Last-Modified: Thu, 31 Dec 2026 14:23:23 GMT. | ETag: "0480b54fbc12f385a59652a41da32cab". | x-amz-server-side-encryption: AES256. | X-Cache: Hit from cloudfront. | Via: 1.1 d877346b368e974486e739220882b59e.cloudfront.net (CloudFront). | X-Amz-Cf-Pop: JFK50-P4. | X-Amz-Cf-Id: 2bGunUqxN4_-Qayob_8cCm3ZX3IrM8f0rkU2hYPZF5FOgZ0bvYLi8g==. | Age: 80270. | X-Frame
+== DAEMONLOG
+     13 request.host=172.20.0.8:2280
+     11 request.method=POST
+     11 request.ip=89.167.79.8
+      5 request.path=/files/bulk-download
+      3 request.path=/process/execute
+      2 request.method=GET
+      2 request.ip=172.20.0.1
+      1 request.path=/version
+      1 request.path=/user-home-dir
+      1 request.path=/init
+      1 request.path=/git/clone
+      1 request.path=/git/branches
+
+== REPLW grep 
