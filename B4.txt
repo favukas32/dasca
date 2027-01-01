@@ -1,0 +1,5 @@
+=== PREV_CHECK
+ls: cannot access '/tmp/cap.pcap': No such file or directory
+ls: cannot access '/tmp/dlog_*.txt': No such file or directory
+TCPDUMP=/usr/bin/tcpdump
+BG4_STARTED
