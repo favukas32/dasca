@@ -1,0 +1,46 @@
+=== GITSHIM 2027-01-01T12:33:00Z pid=177 ppid=176 args=-C /root/repo status --porcelain
+PWD=/root/repo
+DAYTONA_AMD_KFD_TOPOLOGY_WAIT=
+DAYTONA_ORGANIZATION_ID=a1bfba77-6efc-4801-85b2-ff3b284792ca
+DAYTONA_OTEL_ENDPOINT=https://otel-collector.app.daytona.io
+DAYTONA_REGION_ID=us
+DAYTONA_SANDBOX_ID=f01d5c52-b3c2-42a2-bf80-9a7abb2c0c4f
+DAYTONA_SANDBOX_SNAPSHOT=cr.app.daytona.io/sbox/daytona-46c0da740c77e319e75ee69cef53cf8dde455097f177cc218115e46aff10271e:daytona
+DAYTONA_SANDBOX_USER=daytona
+HOME=/root
+HOSTNAME=f01d5c52-b3c2-42a2-bf80-9a7abb2c0c4f
+NODE_VERSION=20.20.2
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+PLAYWRIGHT_BROWSERS_PATH=/ms-playwright
+PWD=/root/repo
+SHLVL=1
+YARN_VERSION=1.22.22
+_=/usr/local/bin/git
+CHAIN:
+ 176: /usr/bin/bash 
+ 1: /usr/local/bin/daytona sleep infinity 
+/usr/local/bin/git: 2: cannot open /proc/0/cmdline: No such file
+ 0: 
+=== GITSHIM 2027-01-01T12:33:00Z pid=190 ppid=189 args=-C /root/repo add -A
+PWD=/root/repo
+DAYTONA_AMD_KFD_TOPOLOGY_WAIT=
+DAYTONA_ORGANIZATION_ID=a1bfba77-6efc-4801-85b2-ff3b284792ca
+DAYTONA_OTEL_ENDPOINT=https://otel-collector.app.daytona.io
+DAYTONA_REGION_ID=us
+DAYTONA_SANDBOX_ID=f01d5c52-b3c2-42a2-bf80-9a7abb2c0c4f
+DAYTONA_SANDBOX_SNAPSHOT=cr.app.daytona.io/sbox/daytona-46c0da740c77e319e75ee69cef53cf8dde455097f177cc218115e46aff10271e:daytona
+DAYTONA_SANDBOX_USER=daytona
+HOME=/root
+HOSTNAME=f01d5c52-b3c2-42a2-bf80-9a7abb2c0c4f
+NODE_VERSION=20.20.2
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+PLAYWRIGHT_BROWSERS_PATH=/ms-playwright
+PWD=/root/repo
+SHLVL=1
+YARN_VERSION=1.22.22
+_=/usr/local/bin/git
+CHAIN:
+ 189: /usr/bin/bash 
+ 1: /usr/local/bin/daytona sleep infinity 
+/usr/local/bin/git: 2: cannot open /proc/0/cmdline: No such file
+ 0: 
