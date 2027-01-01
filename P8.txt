@@ -1,0 +1,48 @@
+== TOK2 ALL invalid token
+== NORMBYPASS
+//metrics=404 404 page not found
+/./metrics=404 404 page not found
+/metrics/.=404 404 page not found
+/%2e/metrics=404 404 page not found
+/metrics%2f=301 <a href="/metrics">Moved Permanently</a>. 
+/%6detrics=401 {"statusCode":401,"message":"unauthorized: authorization header required","code":"UNAUTHOR
+/metrics;x=404 404 page not found
+/metrics?x=1=401 {"statusCode":401,"message":"unauthorized: authorization header required","code":"UNAUTHOR
+/METRICS=404 404 page not found
+/metrics/..%2fmetrics=404 404 page not found
+/metrics%00=404 404 page not found
+/x/../metrics=404 404 page not found
+/metrics%3F=404 404 page not found
+/metrics/..;/metrics=404 404 page not found
+/././metrics=404 404 page not found
+== PUBPATHS
+/ping=404 404 page not found
+/status=404 404 page not found
+/ready=404 404 page not found
+/live=404 404 page not found
+/healthcheck=404 404 page not found
+/info=404 404 page not found
+/debug/pprof/=404 404 page not found
+/debug/vars=404 404 page not found
+/vars=404 404 page not found
+/actuator=404 404 page not found
+/actuator/health=404 404 page not found
+/-=404 404 page not found
+/api/x=404 404 page not found
+/docs/x=404 404 page not found
+/swagger=404 404 page not found
+/version=404 404 page not found
+/metrics2=404 404 page not found
+/metrics/=301 <a href="/metrics">Moved Permanently</a>. 
+== HDR {"XForwardedFor":"127.0.0.1"} 401 {"statusCode":401,"message":"unauthorized: authorization header required","code":"UNAU
+== HDR {"XRealIP":"127.0.0.1"} 401 {"statusCode":401,"message":"unauthorized: authorization header required","code":"UNAU
+== HDR {"Forwarded":"for=127.0.0.1"} 401 {"statusCode":401,"message":"unauthorized: authorization header required","code":"UNAU
+== HDR {"X-Forwarded-For":"127.0.0.1","Host":"localhost:3000"} 401 {"statusCode":401,"message":"unauthorized: authorization header required","code":"UNAU
+== HDR {"Host":"localhost"} 401 {"statusCode":401,"message":"unauthorized: authorization header required","code":"UNAU
+== HDR {"Host":"daytona.work"} 401 {"statusCode":401,"message":"unauthorized: authorization header required","code":"UNAU
+== AV "Bearer  secret_api_token" 401 {"statusCode":401,"message":"unauthorized: invalid authorization header format","code"
+== AV "bearer secret_api_token" 401 {"statusCode":401,"message":"unauthorized: invalid authorization header format","code"
+== AV "Bearer secret_api_token " 401 {"statusCode":401,"message":"unauthorized: invalid token","code":"UNAUTHORIZED","times
+== AV "Bearer\ts ecret_api_token" 401 {"statusCode":401,"message":"unauthorized: invalid authorization header format","code"
+== AV "SECRET_API_TOKEN" 401 {"statusCode":401,"message":"unauthorized: invalid authorization header format","code"
+== AV "\"secret_api_token\"" 401 {"statusCode":401,"message":"unauthorized: invalid authorization header format","code"
