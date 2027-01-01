@@ -1,0 +1,19 @@
+=== GW3000
+-- /
+HTTP/1.0 400 Bad Request
+
+Client sent an HTTP request to an HTTPS server.
+
+-- /health
+HTTP/1.0 400 Bad Request
+
+Client sent an HTTP request to an HTTPS server.
+
+-- /api
+HTTP/1.0 400 Bad Request
+
+Client sent an HTTP request to an HTTPS server.
+
+-- /v1
+HTTP/1.0 400 Bad Request
+
