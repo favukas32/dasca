@@ -1,0 +1,18 @@
+== A RESULTS: api=E:ESERVFAIL ; daytona=E:ESERVFAIL ; runner=E:ESERVFAIL ; daytona-runner=E:ESERVFAIL ; runner-manager=E:ESERVFAIL ; ssh-gateway=E:ESERVFAIL ; sshgateway=E:ESERVFAIL ; proxy=E:ESERVFAIL ; daytona-proxy=E:ESERVFAIL ; postgres=E:ESERVFAIL ; postgresql=E:ESERVFAIL ; redis=E:ESERVFAIL ; db=E:ESERVFAIL ; minio=E:ESERVFAIL ; registry=E:ESERVFAIL ; snapshot-manager=E:ESERVFAIL ; envoy=E:ESERVFAIL ; egress=E:ESERVFAIL ; sandbox=E:ESERVFAIL ; toolbox=E:ESERVFAIL ; cloudybot=E:ESERVFAIL ; cloudaxis=E:ESERVFAIL ; openclaw=E:ESERVFAIL ; gateway=E:ESERVFAIL ; vault=E:ESERVFAIL ; kubernetes=E:ESERVFAIL ; docker=E:ESERVFAIL ; api-server=E:ESERVFAIL ; deployment=E:ESERVFAIL ; server=E:ESERVFAIL ; registry-1.docker.io=34.192.162.138,34.205.97.25,44.207.186.179,52.204.45.207,23.23.235.206,52.200.154.227,52.4.135.79,54.91.215.191 ; dockerhub=E:ESERVFAIL ; pypi=E:ESERVFAIL ; npm=E:ESERVFAIL ; github=E:ESERVFAIL ; metadata=E:ESERVFAIL
+== REV 172.20.0.1: h1486,h1486.local .2 E:ENOTFOUND .8 E:ENOTFOUND .14 E:ENOTFOUND .26 E:ENOTFOUND
+== PTR24 2 :: 172.20.0.1=h1486,h1486.local ; 172.20.0.55=
+== PTR-RAND 0 :: 
+== 18053 h1 / ERR ECONNRESET
+== 18080 h1 / ERR ECONNRESET
+== 18053 h2 / H2   TR=
+== 18080 h2 / H2   TR=
+== 18053 h2 /health H2   TR=
+== 18080 h2 /health H2   TR=
+== 18053 grpc health H2   TR=
+== 18080 grpc health H2   TR=
+== 18053 h2 POST /runner.RunnerService/Ping H2   TR=
+== SNI/ALPN 18053 ERR ECONNRESET ERR ECONNRESET ERR ECONNRESET
+== SNI/ALPN 18080 ERR ECONNRESET ERR ECONNRESET ERR ECONNRESET
+== NPM 
+added 5 packages in 830ms
+
