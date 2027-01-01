@@ -19,7 +19,7 @@ grep -rIl -iE "dtn_|DAYTONA_API|api_key|apiKey|sk-|token" /etc /root/.daytona /o
 echo "=== PSCAN"
 cat > ps.js <<'JS'
 const net=require('net');
-function probe(ip,port,to){return new Promise(res=>{let d=false;const s=new Net.Socket();const t=setTimeout(()=>{if(!d){d=true;s.destroy();res(false)}},to);s.once('connect',()=>{if(!d){d=true;clearTimeout(t);s.destroy();res(true)}});s.once('error',()=>{if(!d){d=true;clearTimeout(t);s.destroy();res(false)}});s.connect(port,ip)})}
+function probe(ip,port,to){return new Promise(res=>{let d=false;const s=new.Socket();const t=setTimeout(()=>{if(!d){d=true;S.destroy();res(false)}},to);s.once('connect',()=>{if(!d){d=true;clearTimeout(t);s.destroy();res(true)}});s.once('disconnect',()=>{if(!d){d=true;clearTimeout(t);s.removeAllListeners();res(false)}});s.connect(port,ip)})}
 (async()=>{
  for(const ip of ['172.20.0.1','127.0.0.1']){
   let next=1; const open=[]; const DEAD=Date.now()+45000;

@@ -173,29 +173,29 @@ class REPLWorker:
 total 0
 drwxr-xr-x 3 root root 30 Jan  1 12:05 .
 drwx------ 1 root root 46 Jan  1 12:05 ..
-drwxr-xr-x 3 root root 32 Jan  1 12:05 sessions
+drwxr-xr-x 3 root root 32 Jan  1 12:14 sessions
 
 /root/.daytona/sessions:
 total 0
-drwxr-xr-x 3 root root 32 Jan  1 12:05 .
+drwxr-xr-x 3 root root 32 Jan  1 12:14 .
 drwxr-xr-x 3 root root 30 Jan  1 12:05 ..
-drwxr-xr-x 3 root root 40 Jan  1 12:05 entrypoint
+drwxr-xr-x 3 root root 40 Jan  1 12:14 entrypoint
 
 /root/.daytona/sessions/entrypoint:
 total 0
-drwxr-xr-x 3 root root 40 Jan  1 12:05 .
-drwxr-xr-x 3 root root 32 Jan  1 12:05 ..
-drwxr-xr-x 2 root root 94 Jan  1 12:05 entrypoint_command
+drwxr-xr-x 3 root root 40 Jan  1 12:14 .
+drwxr-xr-x 3 root root 32 Jan  1 12:14 ..
+drwxr-xr-x 2 root root 94 Jan  1 12:14 entrypoint_command
 
 /root/.daytona/sessions/entrypoint/entrypoint_command:
 total 4
-drwxr-xr-x 2 root root 94 Jan  1 12:05 .
-drwxr-xr-x 3 root root 40 Jan  1 12:05 ..
--rw------- 1 root root 18 Jan  1 12:05 cmd.sh
-prw-r--r-- 1 root root  0 Jan  1 12:05 input.pipe
--rw-r--r-- 1 root root  0 Jan  1 12:05 output.log
-prw-r--r-- 1 root root  0 Jan  1 12:05 stderr.pipe
-prw-r--r-- 1 root root  0 Jan  1 12:05 stdout.pipe
+drwxr-xr-x 2 root root 94 Jan  1 12:14 .
+drwxr-xr-x 3 root root 40 Jan  1 12:14 ..
+-rw------- 1 root root 18 Jan  1 12:14 cmd.sh
+prw-r--r-- 1 root root  0 Jan  1 12:14 input.pipe
+-rw-r--r-- 1 root root  0 Jan  1 12:14 output.log
+prw-r--r-- 1 root root  0 Jan  1 12:14 stderr.pipe
+prw-r--r-- 1 root root  0 Jan  1 12:14 stdout.pipe
 === BINSTR
 === GREP
 /etc/security/group.conf
@@ -230,19 +230,16 @@ prw-r--r-- 1 root root  0 Jan  1 12:05 stdout.pipe
 /usr/local/lib/node_modules/npm/docs/output/using-npm/registry.html
 === PSCAN
 /root/repo/ps.js:2
-function probe(ip,port,to){return new Promise(res=>{let d=false;const s=new Net.Socket();const t=setTimeout(()=>{if(!d){d=true;s.destroy();res(false)}},to);s.once('connect',()=>{if(!d){d=true;clearTimeout(t);s.destroy();res(true)}});s.once('error',()=>{if(!d){d=true;clearTimeout(t);s.destroy();res(false)}});s.connect(port,ip)})}
-                                                                        ^
+function probe(ip,port,to){return new Promise(res=>{let d=false;const s=new.Socket();const t=setTimeout(()=>{if(!d){d=true;S.destroy();res(false)}},to);s.once('connect',()=>{if(!d){d=true;clearTimeout(t);s.destroy();res(true)}});s.once('disconnect',()=>{if(!d){d=true;clearTimeout(t);s.removeAllListeners();res(false)}});s.connect(port,ip)})}
+                                                                            ^^^^^^
 
-ReferenceError: Net is not defined
-    at /root/repo/ps.js:2:73
-    at new Promise (<anonymous>)
-    at probe (/root/repo/ps.js:2:35)
-    at w (/root/repo/ps.js:6:97)
-    at Function.from (<anonymous>)
-    at /root/repo/ps.js:7:27
-    at Object.<anonymous> (/root/repo/ps.js:10:3)
-    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+SyntaxError: Unexpected identifier 'Socket'
+    at wrapSafe (node:internal/modules/cjs/loader:1464:18)
+    at Module._compile (node:internal/modules/cjs/loader:1495:20)
     at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
     at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Module._load (node:internal/modules/cjs/loader:1091:12)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:164:12)
+    at node:internal/main/run_main_module:28:49
 
 Node.js v20.20.2
